@@ -2,7 +2,7 @@
 
 They Said, Space Saw is a comparison between what landfills _say_ they leak and what was _actually_ seen from above. The user types in a US city, flies down to the nearest measured landfill on a 3D map, and sees how much methane it reported next to how much planes and satellites measured. From there, they can see who is downwind and create a letter asking for an inspection.
 
-**Live demo:** https://space-saw.vercel.app
+**Live demo:** https://space-saw-gurshan.vercel.app
 
 <img width="1918" height="912" alt="Home screen with a search box and a globe of measured landfills" src="https://github.com/user-attachments/assets/09b6c201-c5ff-4584-ab76-2c63d33b4f13" />
 
@@ -51,7 +51,7 @@ Comparing the numbers also showed a pattern. Landfills with gas wells calculate 
 
 ## Try it
 
-Open the [live demo](https://space-saw.vercel.app) in a recent version of Chrome, Safari, Edge, or Firefox. Press "Watch the demo" for a tour, or search "Corvallis" to see the example used above.
+Open the [live demo](https://space-saw-gurshan.vercel.app) in a recent version of Chrome, Safari, Edge, or Firefox. Press "Watch the demo" for a tour, or search "Corvallis" to see the example used above.
 
 To run it on your own computer, install [Node](https://nodejs.org/en) (20 or newer), download this repo, type `npm start` in its folder, and open http://localhost:4320. You still need internet for the map photos and wind. To run the tests, use `npm test` (needs Node 22).
 
