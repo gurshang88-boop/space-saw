@@ -1,6 +1,8 @@
 # They Said, Space Saw
 
-They Said, Space Saw is a comparison between what landfills _say_ they leak and what was _actually_ seen from above. The user types in a US city, flies down to the nearest measured landfill on a 3D map, and sees how much methane it reported next to how much planes and satellites measured. From there, they can see who is downwind and create a letter asking for inspection.
+They Said, Space Saw is a comparison between what landfills _say_ they leak and what was _actually_ seen from above. The user types in a US city, flies down to the nearest measured landfill on a 3D map, and sees how much methane it reported next to how much planes and satellites measured. From there, they can see who is downwind and create a letter asking for an inspection.
+
+**Live demo:** https://space-saw.vercel.app
 
 <img width="1918" height="912" alt="Home screen with a search box and a globe of measured landfills" src="https://github.com/user-attachments/assets/09b6c201-c5ff-4584-ab76-2c63d33b4f13" />
 
@@ -33,11 +35,11 @@ The last steps have happened before. After a NASA plane found large leaks at a L
 3. The average is compared to the landfill's latest report or its 5 year average, whichever is higher.
 4. It only counts as a "big gap" if gas was seen on at least 4 days, the average is at least 5 times the report, and even the low estimate is at least 2 times the report. Only 9 of the 307 landfills compared passed all of that.
 
-These rules were made to be as fair as possible to the landfills. Using the higher reported number means one unusually low year can't make a landfill look worse than it is, and only averaging the days with gas would make the leak look bigger.
+These rules were made to be as fair as possible to the landfills. Using the higher reported number means one unusually low year can't make a landfill look worse than it is. Empty flyovers count as 0 because averaging only the days with gas would make the leak look bigger.
 
 For landfills that have never been measured, a model predicts which ones leak the most. It uses ridge regression, which is basically a weighted sum where no single input gets too much say. Random forest and LightGBM were tried too, but they did worse, likely because there were only a couple hundred measured landfills to learn from. All of the results, including what failed, are in [docs/learning.md](docs/learning.md).
 
-It is plain JavaScript with Node.js and MapLibre, with no packages to install. `scripts/` downloads the data, `finder/` has the comparison logic and the model, `data/` stores the results, `server/` runs the site, `web/` is everything the user sees, and `test/` contains 625 tests.
+The code is plain JavaScript with Node.js and MapLibre, with no packages to install. `scripts/` downloads the data, `finder/` has the comparison logic and the model, `data/` stores the results, `server/` runs the site, `web/` is everything the user sees, and `test/` contains 625 tests.
 
 ## What makes it different
 
@@ -45,11 +47,13 @@ Carbon Mapper publishes the measurements that this project uses, and the Environ
 
 In real life, a community group could bring the report to a public meeting, or a state agency could use the list to pick which landfills to visit first. It runs in a browser and uses free public data, so there is no equipment to buy.
 
-It also turned up something interesting. Landfills with gas wells calculate their leak in two ways and can report either one. The 169 that picked the lower answer leaked about 1.9 times what they reported on average, while the 99 that picked the higher answer were pretty close (0.9 times).
+Comparing the numbers also showed a pattern. Landfills with gas wells calculate their leak in two ways and can report either one. The 169 that picked the lower answer leaked about 1.9 times what they reported on average, while the 99 that picked the higher answer were pretty close (0.9 times).
 
 ## Try it
 
-Install [Node](https://nodejs.org/en) (20 or newer), then type `npm start` in the terminal and open [http://localhost:4320](http://localhost:4320). Press "Watch the demo" for a tour, or search "Corvallis" to see the example used above. An internet connection is needed for the map photos and wind. To run the tests, use `npm test` (needs Node 22).
+Open the [live demo](https://space-saw.vercel.app) in a recent version of Chrome, Safari, Edge, or Firefox. Press "Watch the demo" for a tour, or search "Corvallis" to see the example used above.
+
+To run it on your own computer, install [Node](https://nodejs.org/en) (20 or newer), download this repo, type `npm start` in its folder, and open http://localhost:4320. You still need internet for the map photos and wind. To run the tests, use `npm test` (needs Node 22).
 
 **Working now:** city and ZIP code search, 284 measured landfills, every day of readings, the best spot to check first, a two day downwind forecast, predictions, and the letter, flyer (English and Spanish), and inspector report.
 
