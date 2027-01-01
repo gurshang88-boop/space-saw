@@ -1,0 +1,18 @@
+{
+  "name": "space-saw",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Finds landfills that leak far more gas than they report.",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.mjs",
+    "data": "node scripts/fetch.mjs && node scripts/spots.mjs && node scripts/checks.mjs && node scripts/newer-reports.mjs && node scripts/places.mjs && node scripts/build.mjs && node scripts/near.mjs && node scripts/no-picture.mjs && node scripts/build.mjs && node scripts/health.mjs && node scripts/prove.mjs && node scripts/predict.mjs && node scripts/leaks.mjs",
+    "trash": "node scripts/trash-photos.mjs && node scripts/trash-cells.mjs && node scripts/trash.mjs",
+    "year": "node scripts/year.mjs",
+    "pack": "node scripts/pack.mjs",
+    "warm": "node scripts/warm.mjs",
+    "keep": "node scripts/keep.mjs",
+    "test": "node --test --experimental-test-coverage test/*.test.mjs"
+  }
+}

@@ -1,0 +1,14 @@
+.claude
+.git
+node_modules
+coverage
+docs
+test
+HANDOFF.md
+README.md
+data/raw
+data/more
+data/cache/tiles
+*.part
+data/cache/trash
+data/trash-labels.json
