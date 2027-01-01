@@ -1,0 +1,312 @@
+[
+ {
+  "plume": "CH4_PlumeComplex-696",
+  "at": "2023-02-20T19:43:24Z",
+  "lat": 33.08318,
+  "lon": -112.28606,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 1700,
+  "landfill": 1007815
+ },
+ {
+  "plume": "CH4_PlumeComplex-732",
+  "at": "2023-02-24T18:10:00Z",
+  "lat": 32.11801,
+  "lon": -110.87842,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 1910,
+  "landfill": 1002799
+ },
+ {
+  "plume": "CH4_PlumeComplex-829",
+  "at": "2023-04-18T20:01:18Z",
+  "lat": 39.85729,
+  "lon": -104.75607,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2145,
+  "landfill": 1006044
+ },
+ {
+  "plume": "CH4_PlumeComplex-852",
+  "at": "2023-04-23T19:12:32Z",
+  "lat": 33.07938,
+  "lon": -112.28768,
+  "kgPerHour": 677.7725,
+  "plusMinus": 244.3413,
+  "mostPpmM": 3477,
+  "landfill": 1007815
+ },
+ {
+  "plume": "CH4_PlumeComplex-858",
+  "at": "2023-04-24T16:49:49Z",
+  "lat": 38.82705,
+  "lon": -90.01874,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 4117,
+  "landfill": 1003697
+ },
+ {
+  "plume": "CH4_PlumeComplex-323",
+  "at": "2023-06-22T19:32:01Z",
+  "lat": 37.87868,
+  "lon": -121.18843,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2373,
+  "landfill": 1004010
+ },
+ {
+  "plume": "CH4_PlumeComplex-153",
+  "at": "2023-06-30T16:17:28Z",
+  "lat": 33.0821,
+  "lon": -112.28768,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 1998,
+  "landfill": 1007815
+ },
+ {
+  "plume": "CH4_PlumeComplex-275",
+  "at": "2023-07-29T20:53:42Z",
+  "lat": 33.67692,
+  "lon": -112.46771,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 1462,
+  "landfill": 1000031
+ },
+ {
+  "plume": "CH4_PlumeComplex-2903",
+  "at": "2023-08-21T18:41:29Z",
+  "lat": 32.68301,
+  "lon": -96.71206,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 1846,
+  "landfill": 1006817
+ },
+ {
+  "plume": "CH4_PlumeComplex-2906",
+  "at": "2023-08-22T19:25:19Z",
+  "lat": 38.31247,
+  "lon": -121.82827,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2124,
+  "landfill": 1005042
+ },
+ {
+  "plume": "CH4_PlumeComplex-1002",
+  "at": "2023-08-23T17:06:09Z",
+  "lat": 36.40381,
+  "lon": -89.15442,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 5694,
+  "landfill": 1007062
+ },
+ {
+  "plume": "CH4_PlumeComplex-1108",
+  "at": "2023-08-25T17:05:57Z",
+  "lat": 33.03167,
+  "lon": -96.95498,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2981,
+  "landfill": 1007780
+ },
+ {
+  "plume": "CH4_PlumeComplex-1109",
+  "at": "2023-08-25T17:06:09Z",
+  "lat": 32.67922,
+  "lon": -96.72886,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 3274,
+  "landfill": 1006817
+ },
+ {
+  "plume": "CH4_PlumeComplex-2555",
+  "at": "2024-01-29T19:58:57Z",
+  "lat": 33.08318,
+  "lon": -112.2866,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 1423,
+  "landfill": 1007815
+ },
+ {
+  "plume": "CH4_PlumeComplex-2540",
+  "at": "2024-01-30T17:39:50Z",
+  "lat": 34.18933,
+  "lon": -80.2759,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2068,
+  "landfill": 1002557
+ },
+ {
+  "plume": "CH4_PlumeComplex-3114",
+  "at": "2024-04-01T20:10:20Z",
+  "lat": 37.8776,
+  "lon": -121.18897,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 5614,
+  "landfill": 1004010
+ },
+ {
+  "plume": "CH4_PlumeComplex-3123",
+  "at": "2024-04-07T15:27:44Z",
+  "lat": 40.80403,
+  "lon": -80.07202,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2945,
+  "landfill": 1002035
+ },
+ {
+  "plume": "CH4_PlumeComplex-3071",
+  "at": "2024-04-22T17:51:02Z",
+  "lat": 29.95233,
+  "lon": -95.23501,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 3495,
+  "landfill": 1007800
+ },
+ {
+  "plume": "CH4_PlumeComplex-3257",
+  "at": "2024-06-24T15:17:51Z",
+  "lat": 40.89024,
+  "lon": -86.6916,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 3411,
+  "landfill": 1007812
+ },
+ {
+  "plume": "CH4_PlumeComplex-3508",
+  "at": "2024-08-03T19:04:15Z",
+  "lat": 38.30813,
+  "lon": -121.82718,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2097,
+  "landfill": 1005042
+ },
+ {
+  "plume": "CH4_PlumeComplex-3409",
+  "at": "2024-08-06T15:07:10Z",
+  "lat": 29.93118,
+  "lon": -90.26274,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 4866,
+  "landfill": 1005717
+ },
+ {
+  "plume": "CH4_PlumeComplex-3416",
+  "at": "2024-08-07T17:28:38Z",
+  "lat": 37.46062,
+  "lon": -121.94051,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 5899,
+  "landfill": 1006179
+ },
+ {
+  "plume": "CH4_PlumeComplex-3486",
+  "at": "2024-08-25T17:31:15Z",
+  "lat": 33.94587,
+  "lon": -117.83581,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2129,
+  "landfill": 1002320
+ },
+ {
+  "plume": "CH4_PlumeComplex-3538",
+  "at": "2024-09-29T17:42:36Z",
+  "lat": 29.93606,
+  "lon": -90.26599,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 5214,
+  "landfill": 1005717
+ },
+ {
+  "plume": "CH4_PlumeComplex-3528",
+  "at": "2024-09-30T20:03:54Z",
+  "lat": 37.87543,
+  "lon": -121.18301,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 2433,
+  "landfill": 1004010
+ },
+ {
+  "plume": "CH4_PlumeComplex-3624",
+  "at": "2024-10-03T16:07:56Z",
+  "lat": 35.72656,
+  "lon": -82.62919,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 4031,
+  "landfill": 1001775
+ },
+ {
+  "plume": "CH4_PlumeComplex-3634",
+  "at": "2024-10-04T18:27:15Z",
+  "lat": 37.87814,
+  "lon": -121.19494,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 4391,
+  "landfill": 1004010
+ },
+ {
+  "plume": "CH4_PlumeComplex-3663",
+  "at": "2024-10-05T16:06:04Z",
+  "lat": 33.2979,
+  "lon": -96.52932,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 3769,
+  "landfill": 1004377
+ },
+ {
+  "plume": "CH4_PlumeComplex-3661",
+  "at": "2024-10-07T16:08:51Z",
+  "lat": 41.38964,
+  "lon": -96.24411,
+  "kgPerHour": 769.457,
+  "plusMinus": 74.9329,
+  "mostPpmM": 1811,
+  "landfill": 1007835
+ },
+ {
+  "plume": "CH4_PlumeComplex-3666",
+  "at": "2024-10-11T22:36:25Z",
+  "lat": 37.88031,
+  "lon": -121.18572,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 3034,
+  "landfill": 1004010
+ },
+ {
+  "plume": "CH4_PlumeComplex-3677",
+  "at": "2024-10-20T17:05:04Z",
+  "lat": 34.27989,
+  "lon": -84.36325,
+  "kgPerHour": null,
+  "plusMinus": null,
+  "mostPpmM": 22890,
+  "landfill": 1006328
+ }
+]

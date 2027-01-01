@@ -1,0 +1,6 @@
+A picture of the whole Earth, in web map pieces (z/x/y.jpg, 256 pixels wide).
+
+Picture: NASA Blue Marble with shaded hills and sea floor, NASA Earth Observatory. Free to use, NASA asks to be credited.
+Came from: the npm package @freetiler/nasa-bluemarble 1.0.17, which carries the same picture already cut for web maps.
+What we did: saved the pieces again as smaller JPEGs. Zoom 0 to 4 is the whole world. Zoom 5 and 6 is only the US and the land around each landfill.
+Used for: the photo when the main photo server does not answer. See server/tiles.mjs.

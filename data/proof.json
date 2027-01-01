@@ -1,0 +1,79 @@
+{
+ "coffinButte": [
+  {
+   "day": "2024-01-01",
+   "judged": 10,
+   "rank": null,
+   "times": null,
+   "flagged": false
+  },
+  {
+   "day": "2024-07-01",
+   "judged": 21,
+   "rank": null,
+   "times": null,
+   "flagged": false
+  },
+  {
+   "day": "2025-01-01",
+   "judged": 32,
+   "rank": 1,
+   "times": 17.99292921586731,
+   "flagged": true
+  },
+  {
+   "day": "2025-07-01",
+   "judged": 46,
+   "rank": 1,
+   "times": 13.6440414163189,
+   "flagged": true
+  },
+  {
+   "day": "2025-11-01",
+   "judged": 58,
+   "rank": 1,
+   "times": 12.108551271933893,
+   "flagged": true
+  },
+  {
+   "day": "2026-03-01",
+   "judged": 73,
+   "rank": 1,
+   "times": 12.108551271933893,
+   "flagged": true
+  }
+ ],
+ "splitDay": "2025-07-01",
+ "heldUp": {
+  "rechecked": 3,
+  "stillAbove": 3,
+  "stillDouble": 3,
+  "stillFive": 2
+ },
+ "later": [
+  {
+   "id": 1007054,
+   "name": "Coffin Butte Landfill",
+   "state": "OR",
+   "before": 13.6440414163189,
+   "after": 12.591147370799474,
+   "daysAfter": 13
+  },
+  {
+   "id": 1004487,
+   "name": "Richland Creek Road Landfill",
+   "state": "GA",
+   "before": 7.752111311096828,
+   "after": 6.6613820490274565,
+   "daysAfter": 1
+  },
+  {
+   "id": 1007815,
+   "name": "Butterfield Station Landfill",
+   "state": "AZ",
+   "before": 6.078025583894378,
+   "after": 3.4618751517729875,
+   "daysAfter": 2
+  }
+ ]
+}
