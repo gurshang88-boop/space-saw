@@ -1,0 +1,22 @@
+/** Where to check each thing the demo says. */
+export const LINK = {
+  gas: ['EPA on landfill gas', 'https://www.epa.gov/lmop/basic-information-about-landfill-gas'],
+  heat: ['UN on methane', 'https://www.unep.org/en/news-and-stories/story/methane-emissions-are-driving-climate-change-heres-how-reduce-them'],
+  smog: ['UN on methane and smog', 'https://www.ccacoalition.org/short-lived-climate-pollutants/methane'],
+  kids: ['EPA on kids and smog', 'https://www.epa.gov/ground-level-ozone-pollution/health-effects-ozone-pollution'],
+  epa: ['EPA reports', 'https://www.epa.gov/ghgreporting'],
+  twoAnswers: ['EPA on the two answers', 'https://www.epa.gov/ghgreporting/subpart-hh-municipal-solid-waste-landfills'],
+  second: ['Sentinel-5P satellite', 'https://registry.opendata.aws/sentinel5p/'],
+  carbonMapper: ['Carbon Mapper', 'https://data.carbonmapper.org/'],
+  census: ['2020 Census', 'https://www.census.gov/programs-surveys/decennial-census/decade/2020/2020-census-main.html'],
+  diary: ['The study, 2011', 'https://pubmed.ncbi.nlm.nih.gov/21679938/'],
+  visits: ['UN on methane and asthma', 'https://www.unep.org/gef/focal-areas/climate-change-mitigation/our-work/methane'],
+  sixtyOne: ['State of Oregon', 'https://www.oregon.gov/deq/nr/202603valley.pdf'],
+  california: ['State of California', 'https://www.gov.ca.gov/2026/10/27/governor-newsom-doubles-down-on-methane-tracking-as-trump-moves-to-weaken-pollution-protections/'],
+  newRule: ['The new rule', 'https://ww2.arb.ca.gov/news/carb-strengthens-protections-curb-methane-emissions-landfills'],
+  schools: ['OpenStreetMap', 'https://www.openstreetmap.org/'],
+  wind: ['Open-Meteo forecast', 'https://open-meteo.com/'],
+  plume: ['EPA on this math', 'https://www.epa.gov/scram/air-quality-dispersion-modeling'],
+  photos: ['USDA aerial photos', 'https://naip-usdaonline.hub.arcgis.com/'],
+  fine: ['OPB news on the fine', 'https://www.opb.org/article/2026/03/11/coffin-butte-landfill-oregon-deq-fine/'],
+}

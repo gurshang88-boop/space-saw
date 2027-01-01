@@ -1,0 +1,2035 @@
+{
+ "miles": 3,
+ "sources": {
+  "people": {
+   "name": "2020 Census, redistricting files, tables P1 and P3",
+   "year": 2020,
+   "link": "https://www2.census.gov/programs-surveys/decennial/2020/data/01-Redistricting_File--PL_94-171/"
+  },
+  "asthma": {
+   "name": "CDC PLACES, adults who have asthma now, by census tract",
+   "year": 2024,
+   "updated": "2026-12-08",
+   "link": "https://www.cdc.gov/places/",
+   "data": "https://services3.arcgis.com/ZvidGQkLaDJxRSJ2/arcgis/rest/services/PLACES_LocalData_for_BetterHealth/FeatureServer/3"
+  }
+ },
+ "notes": [
+  "Kids are everyone under 18: all people minus people 18 and older. Kids plus adults is everyone.",
+  "A block counts when its middle point is within 3 miles. The Census shifts block counts a little to protect privacy, so small numbers are rough.",
+  "Asthma is an estimate, for adults only. CDC works out a rate for each tract from its 2024 phone survey. Each block gets the rate of its tract, times its own adults.",
+  "\"covered\" is the share of adults who live in a tract with a CDC rate. Adults without one are not in the asthma count, and under 95% the count is null, not zero.",
+  "Tennessee did not collect enough surveys in 2024, and CDC PLACES leaves out Puerto Rico, so landfills there have no asthma count.",
+  "usRate is the same CDC tract rates averaged over all adults, without those two places. The CDC county rates run about 0.3 lower, so compare tracts with tracts.",
+  "This says who lives nearby. It does not say a landfill caused anything."
+ ],
+ "usRate": 11.1,
+ "total": {
+  "landfills": 284,
+  "people": 4545181,
+  "kids": 1056226,
+  "adults": 3488955,
+  "covered": 0.945,
+  "asthma": null,
+  "rate": null
+ },
+ "totalAll": {
+  "landfills": 1124,
+  "people": 18608483,
+  "kids": 4217465,
+  "adults": 14391018,
+  "covered": 0.956,
+  "asthma": 1501266,
+  "rate": 10.9
+ },
+ "landfills": {
+  "1000031": {
+   "kids": 1433,
+   "adults": 9847,
+   "covered": 1,
+   "asthma": 1055,
+   "rate": 10.7
+  },
+  "1000090": {
+   "kids": 16029,
+   "adults": 40690,
+   "covered": 1,
+   "asthma": 4133,
+   "rate": 10.2
+  },
+  "1000217": {
+   "kids": 26,
+   "adults": 135,
+   "covered": 1,
+   "asthma": 16,
+   "rate": 11.9
+  },
+  "1000291": {
+   "kids": 5665,
+   "adults": 24203,
+   "covered": 1,
+   "asthma": 3138,
+   "rate": 13
+  },
+  "1000349": {
+   "kids": 308,
+   "adults": 1568,
+   "covered": 1,
+   "asthma": 146,
+   "rate": 9.3
+  },
+  "1000372": {
+   "kids": 14618,
+   "adults": 47605,
+   "covered": 1,
+   "asthma": 4958,
+   "rate": 10.4
+  },
+  "1000477": {
+   "kids": 1660,
+   "adults": 5310,
+   "covered": 1,
+   "asthma": 642,
+   "rate": 12.1
+  },
+  "1001614": {
+   "kids": 9179,
+   "adults": 38839,
+   "covered": 1,
+   "asthma": 4195,
+   "rate": 10.8
+  },
+  "1001637": {
+   "kids": 540,
+   "adults": 1770,
+   "covered": 1,
+   "asthma": 207,
+   "rate": 11.7
+  },
+  "1001819": {
+   "kids": 92,
+   "adults": 441,
+   "covered": 1,
+   "asthma": 48,
+   "rate": 10.9
+  },
+  "1001847": {
+   "kids": 378,
+   "adults": 1116,
+   "covered": 1,
+   "asthma": 126,
+   "rate": 11.3
+  },
+  "1001909": {
+   "kids": 111,
+   "adults": 1049,
+   "covered": 1,
+   "asthma": 97,
+   "rate": 9.2
+  },
+  "1001960": {
+   "kids": 19,
+   "adults": 78,
+   "covered": 1,
+   "asthma": 7,
+   "rate": 9.3
+  },
+  "1002035": {
+   "kids": 1401,
+   "adults": 5017,
+   "covered": 1,
+   "asthma": 566,
+   "rate": 11.3
+  },
+  "1002038": {
+   "kids": 285,
+   "adults": 1063,
+   "covered": 1,
+   "asthma": 122,
+   "rate": 11.5
+  },
+  "1002059": {
+   "kids": 2148,
+   "adults": 6793,
+   "covered": 1,
+   "asthma": 654,
+   "rate": 9.6
+  },
+  "1002091": {
+   "kids": 1681,
+   "adults": 5941,
+   "covered": 1,
+   "asthma": 710,
+   "rate": 12
+  },
+  "1002106": {
+   "kids": 11425,
+   "adults": 36189,
+   "covered": 1,
+   "asthma": 3481,
+   "rate": 9.6
+  },
+  "1002107": {
+   "kids": 12323,
+   "adults": 30401,
+   "covered": 1,
+   "asthma": 2390,
+   "rate": 7.9
+  },
+  "1002141": {
+   "kids": 166,
+   "adults": 585,
+   "covered": 1,
+   "asthma": 71,
+   "rate": 12.2
+  },
+  "1002158": {
+   "kids": 473,
+   "adults": 1663,
+   "covered": 1,
+   "asthma": 175,
+   "rate": 10.5
+  },
+  "1002249": {
+   "kids": 187,
+   "adults": 542,
+   "covered": 1,
+   "asthma": 67,
+   "rate": 12.4
+  },
+  "1002276": {
+   "kids": 298,
+   "adults": 1300,
+   "covered": 1,
+   "asthma": 148,
+   "rate": 11.4
+  },
+  "1002320": {
+   "kids": 9048,
+   "adults": 32065,
+   "covered": 1,
+   "asthma": 2671,
+   "rate": 8.3
+  },
+  "1002321": {
+   "kids": 159,
+   "adults": 348,
+   "covered": 1,
+   "asthma": 36,
+   "rate": 10.5
+  },
+  "1002466": {
+   "kids": 4189,
+   "adults": 12277,
+   "covered": 0.597,
+   "asthma": null,
+   "rate": null
+  },
+  "1002471": {
+   "kids": 6673,
+   "adults": 15979,
+   "covered": 1,
+   "asthma": 1839,
+   "rate": 11.5
+  },
+  "1002476": {
+   "kids": 82,
+   "adults": 249,
+   "covered": 1,
+   "asthma": 29,
+   "rate": 11.7
+  },
+  "1002477": {
+   "kids": 5021,
+   "adults": 12467,
+   "covered": 1,
+   "asthma": 1372,
+   "rate": 11
+  },
+  "1002478": {
+   "kids": 680,
+   "adults": 2615,
+   "covered": 1,
+   "asthma": 288,
+   "rate": 11
+  },
+  "1002510": {
+   "kids": 330,
+   "adults": 989,
+   "covered": 1,
+   "asthma": 108,
+   "rate": 11
+  },
+  "1002511": {
+   "kids": 949,
+   "adults": 3100,
+   "covered": 1,
+   "asthma": 355,
+   "rate": 11.5
+  },
+  "1002557": {
+   "kids": 542,
+   "adults": 2870,
+   "covered": 1,
+   "asthma": 377,
+   "rate": 13.1
+  },
+  "1002558": {
+   "kids": 99,
+   "adults": 408,
+   "covered": 1,
+   "asthma": 50,
+   "rate": 12.2
+  },
+  "1002567": {
+   "kids": 126,
+   "adults": 471,
+   "covered": 1,
+   "asthma": 53,
+   "rate": 11.2
+  },
+  "1002581": {
+   "kids": 11906,
+   "adults": 36332,
+   "covered": 1,
+   "asthma": 4923,
+   "rate": 13.6
+  },
+  "1002645": {
+   "kids": 19281,
+   "adults": 68660,
+   "covered": 1,
+   "asthma": 7055,
+   "rate": 10.3
+  },
+  "1002646": {
+   "kids": 1222,
+   "adults": 4475,
+   "covered": 1,
+   "asthma": 508,
+   "rate": 11.4
+  },
+  "1002650": {
+   "kids": 4588,
+   "adults": 14761,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1002655": {
+   "kids": 9314,
+   "adults": 34974,
+   "covered": 1,
+   "asthma": 4125,
+   "rate": 11.8
+  },
+  "1002799": {
+   "kids": 7199,
+   "adults": 18948,
+   "covered": 1,
+   "asthma": 2263,
+   "rate": 11.9
+  },
+  "1002896": {
+   "kids": 0,
+   "adults": 17,
+   "covered": 1,
+   "asthma": 2,
+   "rate": 11.3
+  },
+  "1002899": {
+   "kids": 166,
+   "adults": 611,
+   "covered": 1,
+   "asthma": 53,
+   "rate": 8.7
+  },
+  "1002992": {
+   "kids": 2751,
+   "adults": 8631,
+   "covered": 1,
+   "asthma": 841,
+   "rate": 9.7
+  },
+  "1002996": {
+   "kids": 615,
+   "adults": 2128,
+   "covered": 1,
+   "asthma": 239,
+   "rate": 11.2
+  },
+  "1003035": {
+   "kids": 142,
+   "adults": 585,
+   "covered": 1,
+   "asthma": 66,
+   "rate": 11.3
+  },
+  "1003038": {
+   "kids": 549,
+   "adults": 1853,
+   "covered": 1,
+   "asthma": 199,
+   "rate": 10.8
+  },
+  "1003099": {
+   "kids": 8679,
+   "adults": 26307,
+   "covered": 1,
+   "asthma": 2740,
+   "rate": 10.4
+  },
+  "1003101": {
+   "kids": 72,
+   "adults": 307,
+   "covered": 1,
+   "asthma": 37,
+   "rate": 12
+  },
+  "1003104": {
+   "kids": 982,
+   "adults": 4762,
+   "covered": 1,
+   "asthma": 604,
+   "rate": 12.7
+  },
+  "1003137": {
+   "kids": 7749,
+   "adults": 26346,
+   "covered": 1,
+   "asthma": 2999,
+   "rate": 11.4
+  },
+  "1003216": {
+   "kids": 512,
+   "adults": 1634,
+   "covered": 1,
+   "asthma": 206,
+   "rate": 12.6
+  },
+  "1003227": {
+   "kids": 7360,
+   "adults": 32883,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1003265": {
+   "kids": 398,
+   "adults": 1222,
+   "covered": 1,
+   "asthma": 136,
+   "rate": 11.1
+  },
+  "1003281": {
+   "kids": 347,
+   "adults": 1168,
+   "covered": 1,
+   "asthma": 119,
+   "rate": 10.2
+  },
+  "1003283": {
+   "kids": 258,
+   "adults": 965,
+   "covered": 1,
+   "asthma": 127,
+   "rate": 13.2
+  },
+  "1003328": {
+   "kids": 3245,
+   "adults": 10453,
+   "covered": 1,
+   "asthma": 1039,
+   "rate": 9.9
+  },
+  "1003333": {
+   "kids": 288,
+   "adults": 1147,
+   "covered": 1,
+   "asthma": 135,
+   "rate": 11.7
+  },
+  "1003337": {
+   "kids": 218,
+   "adults": 712,
+   "covered": 1,
+   "asthma": 78,
+   "rate": 11
+  },
+  "1003356": {
+   "kids": 806,
+   "adults": 3143,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1003362": {
+   "kids": 4288,
+   "adults": 11984,
+   "covered": 1,
+   "asthma": 1152,
+   "rate": 9.6
+  },
+  "1003394": {
+   "kids": 2488,
+   "adults": 11841,
+   "covered": 1,
+   "asthma": 1212,
+   "rate": 10.2
+  },
+  "1003439": {
+   "kids": 12252,
+   "adults": 30163,
+   "covered": 1,
+   "asthma": 3404,
+   "rate": 11.3
+  },
+  "1003446": {
+   "kids": 5505,
+   "adults": 19403,
+   "covered": 1,
+   "asthma": 1973,
+   "rate": 10.2
+  },
+  "1003456": {
+   "kids": 4175,
+   "adults": 18970,
+   "covered": 1,
+   "asthma": 2346,
+   "rate": 12.4
+  },
+  "1003471": {
+   "kids": 2797,
+   "adults": 5910,
+   "covered": 0.999,
+   "asthma": 708,
+   "rate": 12
+  },
+  "1003478": {
+   "kids": 4098,
+   "adults": 10349,
+   "covered": 1,
+   "asthma": 1116,
+   "rate": 10.8
+  },
+  "1003514": {
+   "kids": 2386,
+   "adults": 8233,
+   "covered": 1,
+   "asthma": 924,
+   "rate": 11.2
+  },
+  "1003560": {
+   "kids": 151,
+   "adults": 1224,
+   "covered": 1,
+   "asthma": 115,
+   "rate": 9.4
+  },
+  "1003582": {
+   "kids": 8784,
+   "adults": 30776,
+   "covered": 1,
+   "asthma": 4114,
+   "rate": 13.4
+  },
+  "1003599": {
+   "kids": 5403,
+   "adults": 20121,
+   "covered": 1,
+   "asthma": 2025,
+   "rate": 10.1
+  },
+  "1003601": {
+   "kids": 12360,
+   "adults": 52537,
+   "covered": 0.999,
+   "asthma": 6421,
+   "rate": 12.2
+  },
+  "1003619": {
+   "kids": 3,
+   "adults": 17,
+   "covered": 1,
+   "asthma": 2,
+   "rate": 9.2
+  },
+  "1003620": {
+   "kids": 249,
+   "adults": 1010,
+   "covered": 1,
+   "asthma": 119,
+   "rate": 11.7
+  },
+  "1003627": {
+   "kids": 92,
+   "adults": 341,
+   "covered": 1,
+   "asthma": 39,
+   "rate": 11.5
+  },
+  "1003639": {
+   "kids": 2816,
+   "adults": 8180,
+   "covered": 1,
+   "asthma": 994,
+   "rate": 12.2
+  },
+  "1003646": {
+   "kids": 2383,
+   "adults": 8060,
+   "covered": 1,
+   "asthma": 871,
+   "rate": 10.8
+  },
+  "1003676": {
+   "kids": 4,
+   "adults": 7,
+   "covered": 1,
+   "asthma": 1,
+   "rate": 12.3
+  },
+  "1003679": {
+   "kids": 5435,
+   "adults": 21486,
+   "covered": 1,
+   "asthma": 2024,
+   "rate": 9.4
+  },
+  "1003680": {
+   "kids": 6720,
+   "adults": 23267,
+   "covered": 1,
+   "asthma": 2339,
+   "rate": 10.1
+  },
+  "1003687": {
+   "kids": 11921,
+   "adults": 41844,
+   "covered": 1,
+   "asthma": 4946,
+   "rate": 11.8
+  },
+  "1003691": {
+   "kids": 57,
+   "adults": 247,
+   "covered": 1,
+   "asthma": 28,
+   "rate": 11.2
+  },
+  "1003697": {
+   "kids": 1584,
+   "adults": 9317,
+   "covered": 1,
+   "asthma": 1100,
+   "rate": 11.8
+  },
+  "1003732": {
+   "kids": 801,
+   "adults": 3440,
+   "covered": 1,
+   "asthma": 451,
+   "rate": 13.1
+  },
+  "1003740": {
+   "kids": 3442,
+   "adults": 10972,
+   "covered": 1,
+   "asthma": 1308,
+   "rate": 11.9
+  },
+  "1003773": {
+   "kids": 1703,
+   "adults": 5993,
+   "covered": 1,
+   "asthma": 698,
+   "rate": 11.6
+  },
+  "1003812": {
+   "kids": 2498,
+   "adults": 7800,
+   "covered": 1,
+   "asthma": 732,
+   "rate": 9.4
+  },
+  "1003826": {
+   "kids": 73,
+   "adults": 2264,
+   "covered": 1,
+   "asthma": 256,
+   "rate": 11.3
+  },
+  "1003864": {
+   "kids": 15774,
+   "adults": 30256,
+   "covered": 1,
+   "asthma": 3645,
+   "rate": 12
+  },
+  "1003911": {
+   "kids": 8848,
+   "adults": 20644,
+   "covered": 1,
+   "asthma": 2211,
+   "rate": 10.7
+  },
+  "1003918": {
+   "kids": 33592,
+   "adults": 90652,
+   "covered": 1,
+   "asthma": 9247,
+   "rate": 10.2
+  },
+  "1003969": {
+   "kids": 2333,
+   "adults": 7110,
+   "covered": 1,
+   "asthma": 792,
+   "rate": 11.1
+  },
+  "1004010": {
+   "kids": 609,
+   "adults": 4522,
+   "covered": 1,
+   "asthma": 422,
+   "rate": 9.3
+  },
+  "1004011": {
+   "kids": 17948,
+   "adults": 56101,
+   "covered": 1,
+   "asthma": 5599,
+   "rate": 10
+  },
+  "1004027": {
+   "kids": 482,
+   "adults": 1775,
+   "covered": 1,
+   "asthma": 220,
+   "rate": 12.4
+  },
+  "1004037": {
+   "kids": 2205,
+   "adults": 5401,
+   "covered": 1,
+   "asthma": 506,
+   "rate": 9.4
+  },
+  "1004042": {
+   "kids": 2246,
+   "adults": 9166,
+   "covered": 1,
+   "asthma": 1196,
+   "rate": 13.1
+  },
+  "1004052": {
+   "kids": 334,
+   "adults": 1252,
+   "covered": 1,
+   "asthma": 138,
+   "rate": 11
+  },
+  "1004059": {
+   "kids": 408,
+   "adults": 1505,
+   "covered": 1,
+   "asthma": 170,
+   "rate": 11.3
+  },
+  "1004065": {
+   "kids": 9002,
+   "adults": 22074,
+   "covered": 1,
+   "asthma": 2400,
+   "rate": 10.9
+  },
+  "1004099": {
+   "kids": 5838,
+   "adults": 23034,
+   "covered": 1,
+   "asthma": 2355,
+   "rate": 10.2
+  },
+  "1004118": {
+   "kids": 484,
+   "adults": 1504,
+   "covered": 1,
+   "asthma": 179,
+   "rate": 11.9
+  },
+  "1004121": {
+   "kids": 12,
+   "adults": 4588,
+   "covered": 1,
+   "asthma": 486,
+   "rate": 10.6
+  },
+  "1004128": {
+   "kids": 868,
+   "adults": 2677,
+   "covered": 1,
+   "asthma": 313,
+   "rate": 11.7
+  },
+  "1004247": {
+   "kids": 4271,
+   "adults": 13270,
+   "covered": 1,
+   "asthma": 1563,
+   "rate": 11.8
+  },
+  "1004256": {
+   "kids": 590,
+   "adults": 2384,
+   "covered": 1,
+   "asthma": 273,
+   "rate": 11.4
+  },
+  "1004330": {
+   "kids": 6398,
+   "adults": 22508,
+   "covered": 1,
+   "asthma": 2369,
+   "rate": 10.5
+  },
+  "1004341": {
+   "kids": 10,
+   "adults": 1337,
+   "covered": 1,
+   "asthma": 145,
+   "rate": 10.9
+  },
+  "1004352": {
+   "kids": 0,
+   "adults": 0,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1004377": {
+   "kids": 3468,
+   "adults": 7238,
+   "covered": 1,
+   "asthma": 729,
+   "rate": 10.1
+  },
+  "1004408": {
+   "kids": 12351,
+   "adults": 27414,
+   "covered": 1,
+   "asthma": 2513,
+   "rate": 9.2
+  },
+  "1004485": {
+   "kids": 104,
+   "adults": 342,
+   "covered": 1,
+   "asthma": 40,
+   "rate": 11.8
+  },
+  "1004487": {
+   "kids": 9719,
+   "adults": 26340,
+   "covered": 1,
+   "asthma": 2608,
+   "rate": 9.9
+  },
+  "1004491": {
+   "kids": 15192,
+   "adults": 39788,
+   "covered": 1,
+   "asthma": 3975,
+   "rate": 10
+  },
+  "1004497": {
+   "kids": 735,
+   "adults": 2737,
+   "covered": 1,
+   "asthma": 351,
+   "rate": 12.8
+  },
+  "1004515": {
+   "kids": 1368,
+   "adults": 5356,
+   "covered": 1,
+   "asthma": 697,
+   "rate": 13
+  },
+  "1004516": {
+   "kids": 0,
+   "adults": 4,
+   "covered": 1,
+   "asthma": 1,
+   "rate": 13
+  },
+  "1004543": {
+   "kids": 3262,
+   "adults": 8747,
+   "covered": 1,
+   "asthma": 1133,
+   "rate": 13
+  },
+  "1004544": {
+   "kids": 85,
+   "adults": 335,
+   "covered": 1,
+   "asthma": 37,
+   "rate": 11.1
+  },
+  "1004548": {
+   "kids": 1088,
+   "adults": 1787,
+   "covered": 1,
+   "asthma": 175,
+   "rate": 9.8
+  },
+  "1004550": {
+   "kids": 3161,
+   "adults": 12123,
+   "covered": 1,
+   "asthma": 1220,
+   "rate": 10.1
+  },
+  "1004627": {
+   "kids": 95,
+   "adults": 343,
+   "covered": 1,
+   "asthma": 42,
+   "rate": 12.1
+  },
+  "1004663": {
+   "kids": 1498,
+   "adults": 5488,
+   "covered": 1,
+   "asthma": 714,
+   "rate": 13
+  },
+  "1004679": {
+   "kids": 1168,
+   "adults": 4423,
+   "covered": 1,
+   "asthma": 526,
+   "rate": 11.9
+  },
+  "1004682": {
+   "kids": 17549,
+   "adults": 51629,
+   "covered": 1,
+   "asthma": 4640,
+   "rate": 9
+  },
+  "1004743": {
+   "kids": 150,
+   "adults": 517,
+   "covered": 1,
+   "asthma": 51,
+   "rate": 9.9
+  },
+  "1004752": {
+   "kids": 5,
+   "adults": 43,
+   "covered": 1,
+   "asthma": 5,
+   "rate": 10.9
+  },
+  "1004759": {
+   "kids": 1101,
+   "adults": 3404,
+   "covered": 1,
+   "asthma": 362,
+   "rate": 10.6
+  },
+  "1004774": {
+   "kids": 9879,
+   "adults": 49382,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1004831": {
+   "kids": 169,
+   "adults": 830,
+   "covered": 1,
+   "asthma": 91,
+   "rate": 10.9
+  },
+  "1004850": {
+   "kids": 377,
+   "adults": 622,
+   "covered": 1,
+   "asthma": 75,
+   "rate": 12.1
+  },
+  "1004856": {
+   "kids": 9969,
+   "adults": 33005,
+   "covered": 1,
+   "asthma": 4082,
+   "rate": 12.4
+  },
+  "1004913": {
+   "kids": 6422,
+   "adults": 27137,
+   "covered": 1,
+   "asthma": 2542,
+   "rate": 9.4
+  },
+  "1004916": {
+   "kids": 1898,
+   "adults": 7246,
+   "covered": 1,
+   "asthma": 855,
+   "rate": 11.8
+  },
+  "1004976": {
+   "kids": 3013,
+   "adults": 11706,
+   "covered": 1,
+   "asthma": 1442,
+   "rate": 12.3
+  },
+  "1005023": {
+   "kids": 1393,
+   "adults": 7443,
+   "covered": 1,
+   "asthma": 765,
+   "rate": 10.3
+  },
+  "1005042": {
+   "kids": 48,
+   "adults": 172,
+   "covered": 1,
+   "asthma": 18,
+   "rate": 10.4
+  },
+  "1005054": {
+   "kids": 4049,
+   "adults": 20385,
+   "covered": 1,
+   "asthma": 2115,
+   "rate": 10.4
+  },
+  "1005061": {
+   "kids": 11056,
+   "adults": 59427,
+   "covered": 1,
+   "asthma": 5424,
+   "rate": 9.1
+  },
+  "1005097": {
+   "kids": 76,
+   "adults": 299,
+   "covered": 1,
+   "asthma": 28,
+   "rate": 9.4
+  },
+  "1005155": {
+   "kids": 7708,
+   "adults": 31769,
+   "covered": 1,
+   "asthma": 3938,
+   "rate": 12.4
+  },
+  "1005158": {
+   "kids": 3407,
+   "adults": 16011,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1005255": {
+   "kids": 147,
+   "adults": 821,
+   "covered": 1,
+   "asthma": 93,
+   "rate": 11.3
+  },
+  "1005257": {
+   "kids": 380,
+   "adults": 1398,
+   "covered": 1,
+   "asthma": 166,
+   "rate": 11.9
+  },
+  "1005281": {
+   "kids": 487,
+   "adults": 1738,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1005282": {
+   "kids": 260,
+   "adults": 878,
+   "covered": 1,
+   "asthma": 99,
+   "rate": 11.3
+  },
+  "1005328": {
+   "kids": 1062,
+   "adults": 5675,
+   "covered": 1,
+   "asthma": 534,
+   "rate": 9.4
+  },
+  "1005347": {
+   "kids": 3878,
+   "adults": 10983,
+   "covered": 1,
+   "asthma": 1084,
+   "rate": 9.9
+  },
+  "1005384": {
+   "kids": 4642,
+   "adults": 17489,
+   "covered": 1,
+   "asthma": 2470,
+   "rate": 14.1
+  },
+  "1005480": {
+   "kids": 34,
+   "adults": 110,
+   "covered": 1,
+   "asthma": 12,
+   "rate": 10.5
+  },
+  "1005482": {
+   "kids": 598,
+   "adults": 2155,
+   "covered": 1,
+   "asthma": 235,
+   "rate": 10.9
+  },
+  "1005493": {
+   "kids": 485,
+   "adults": 2272,
+   "covered": 1,
+   "asthma": 265,
+   "rate": 11.7
+  },
+  "1005518": {
+   "kids": 187,
+   "adults": 583,
+   "covered": 1,
+   "asthma": 70,
+   "rate": 12
+  },
+  "1005630": {
+   "kids": 348,
+   "adults": 3897,
+   "covered": 1,
+   "asthma": 388,
+   "rate": 10
+  },
+  "1005638": {
+   "kids": 12919,
+   "adults": 43425,
+   "covered": 1,
+   "asthma": 5702,
+   "rate": 13.1
+  },
+  "1005652": {
+   "kids": 386,
+   "adults": 1710,
+   "covered": 1,
+   "asthma": 213,
+   "rate": 12.4
+  },
+  "1005656": {
+   "kids": 1517,
+   "adults": 4667,
+   "covered": 1,
+   "asthma": 480,
+   "rate": 10.3
+  },
+  "1005717": {
+   "kids": 2535,
+   "adults": 7855,
+   "covered": 1,
+   "asthma": 935,
+   "rate": 11.9
+  },
+  "1005729": {
+   "kids": 15545,
+   "adults": 40608,
+   "covered": 1,
+   "asthma": 5463,
+   "rate": 13.5
+  },
+  "1005834": {
+   "kids": 20047,
+   "adults": 66009,
+   "covered": 1,
+   "asthma": 6241,
+   "rate": 9.5
+  },
+  "1005891": {
+   "kids": 21215,
+   "adults": 52561,
+   "covered": 1,
+   "asthma": 5485,
+   "rate": 10.4
+  },
+  "1005892": {
+   "kids": 32,
+   "adults": 146,
+   "covered": 1,
+   "asthma": 16,
+   "rate": 11.1
+  },
+  "1005894": {
+   "kids": 5592,
+   "adults": 17295,
+   "covered": 1,
+   "asthma": 1868,
+   "rate": 10.8
+  },
+  "1005985": {
+   "kids": 7688,
+   "adults": 23281,
+   "covered": 1,
+   "asthma": 2635,
+   "rate": 11.3
+  },
+  "1006026": {
+   "kids": 3487,
+   "adults": 13333,
+   "covered": 1,
+   "asthma": 1507,
+   "rate": 11.3
+  },
+  "1006044": {
+   "kids": 3256,
+   "adults": 7298,
+   "covered": 1,
+   "asthma": 850,
+   "rate": 11.6
+  },
+  "1006064": {
+   "kids": 100,
+   "adults": 316,
+   "covered": 1,
+   "asthma": 38,
+   "rate": 12
+  },
+  "1006090": {
+   "kids": 48,
+   "adults": 252,
+   "covered": 1,
+   "asthma": 26,
+   "rate": 10.3
+  },
+  "1006132": {
+   "kids": 1297,
+   "adults": 2570,
+   "covered": 1,
+   "asthma": 293,
+   "rate": 11.4
+  },
+  "1006176": {
+   "kids": 318,
+   "adults": 1208,
+   "covered": 1,
+   "asthma": 138,
+   "rate": 11.4
+  },
+  "1006179": {
+   "kids": 11252,
+   "adults": 36918,
+   "covered": 1,
+   "asthma": 2703,
+   "rate": 7.3
+  },
+  "1006216": {
+   "kids": 99,
+   "adults": 337,
+   "covered": 1,
+   "asthma": 35,
+   "rate": 10.5
+  },
+  "1006219": {
+   "kids": 88,
+   "adults": 545,
+   "covered": 1,
+   "asthma": 63,
+   "rate": 11.6
+  },
+  "1006224": {
+   "kids": 15942,
+   "adults": 43287,
+   "covered": 1,
+   "asthma": 4659,
+   "rate": 10.8
+  },
+  "1006252": {
+   "kids": 7172,
+   "adults": 26290,
+   "covered": 1,
+   "asthma": 3599,
+   "rate": 13.7
+  },
+  "1006276": {
+   "kids": 7069,
+   "adults": 41600,
+   "covered": 1,
+   "asthma": 4594,
+   "rate": 11
+  },
+  "1006300": {
+   "kids": 68,
+   "adults": 240,
+   "covered": 1,
+   "asthma": 31,
+   "rate": 12.8
+  },
+  "1006303": {
+   "kids": 1723,
+   "adults": 7190,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1006304": {
+   "kids": 207,
+   "adults": 655,
+   "covered": 1,
+   "asthma": 79,
+   "rate": 12.1
+  },
+  "1006328": {
+   "kids": 1693,
+   "adults": 5225,
+   "covered": 1,
+   "asthma": 541,
+   "rate": 10.4
+  },
+  "1006351": {
+   "kids": 0,
+   "adults": 0,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1006358": {
+   "kids": 599,
+   "adults": 3118,
+   "covered": 1,
+   "asthma": 351,
+   "rate": 11.3
+  },
+  "1006462": {
+   "kids": 61,
+   "adults": 241,
+   "covered": 1,
+   "asthma": 29,
+   "rate": 12
+  },
+  "1006465": {
+   "kids": 601,
+   "adults": 2126,
+   "covered": 1,
+   "asthma": 232,
+   "rate": 10.9
+  },
+  "1006501": {
+   "kids": 7032,
+   "adults": 19816,
+   "covered": 1,
+   "asthma": 1927,
+   "rate": 9.7
+  },
+  "1006529": {
+   "kids": 362,
+   "adults": 1038,
+   "covered": 1,
+   "asthma": 112,
+   "rate": 10.8
+  },
+  "1006634": {
+   "kids": 21590,
+   "adults": 56265,
+   "covered": 1,
+   "asthma": 5656,
+   "rate": 10.1
+  },
+  "1006777": {
+   "kids": 287,
+   "adults": 1051,
+   "covered": 1,
+   "asthma": 128,
+   "rate": 12.2
+  },
+  "1006817": {
+   "kids": 9698,
+   "adults": 22220,
+   "covered": 1,
+   "asthma": 2630,
+   "rate": 11.8
+  },
+  "1006859": {
+   "kids": 2043,
+   "adults": 8317,
+   "covered": 1,
+   "asthma": 875,
+   "rate": 10.5
+  },
+  "1006876": {
+   "kids": 9799,
+   "adults": 30789,
+   "covered": 1,
+   "asthma": 3607,
+   "rate": 11.7
+  },
+  "1006899": {
+   "kids": 15068,
+   "adults": 37047,
+   "covered": 1,
+   "asthma": 4179,
+   "rate": 11.3
+  },
+  "1006969": {
+   "kids": 3000,
+   "adults": 12431,
+   "covered": 1,
+   "asthma": 1280,
+   "rate": 10.3
+  },
+  "1007001": {
+   "kids": 1256,
+   "adults": 4875,
+   "covered": 1,
+   "asthma": 669,
+   "rate": 13.7
+  },
+  "1007024": {
+   "kids": 272,
+   "adults": 606,
+   "covered": 1,
+   "asthma": 72,
+   "rate": 12
+  },
+  "1007027": {
+   "kids": 1857,
+   "adults": 4569,
+   "covered": 1,
+   "asthma": 573,
+   "rate": 12.6
+  },
+  "1007040": {
+   "kids": 1639,
+   "adults": 4973,
+   "covered": 1,
+   "asthma": 472,
+   "rate": 9.5
+  },
+  "1007044": {
+   "kids": 1837,
+   "adults": 6666,
+   "covered": 1,
+   "asthma": 774,
+   "rate": 11.6
+  },
+  "1007054": {
+   "kids": 398,
+   "adults": 1319,
+   "covered": 1,
+   "asthma": 165,
+   "rate": 12.5
+  },
+  "1007084": {
+   "kids": 3764,
+   "adults": 17957,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1007096": {
+   "kids": 2419,
+   "adults": 8196,
+   "covered": 1,
+   "asthma": 931,
+   "rate": 11.4
+  },
+  "1007112": {
+   "kids": 1311,
+   "adults": 5226,
+   "covered": 1,
+   "asthma": 524,
+   "rate": 10
+  },
+  "1007124": {
+   "kids": 27,
+   "adults": 116,
+   "covered": 1,
+   "asthma": 14,
+   "rate": 12.5
+  },
+  "1007128": {
+   "kids": 2747,
+   "adults": 6181,
+   "covered": 1,
+   "asthma": 619,
+   "rate": 10
+  },
+  "1007192": {
+   "kids": 148,
+   "adults": 533,
+   "covered": 1,
+   "asthma": 61,
+   "rate": 11.5
+  },
+  "1007212": {
+   "kids": 1136,
+   "adults": 3334,
+   "covered": 1,
+   "asthma": 358,
+   "rate": 10.7
+  },
+  "1007219": {
+   "kids": 4461,
+   "adults": 14250,
+   "covered": 1,
+   "asthma": 1443,
+   "rate": 10.1
+  },
+  "1007274": {
+   "kids": 58,
+   "adults": 237,
+   "covered": 1,
+   "asthma": 29,
+   "rate": 12.2
+  },
+  "1007276": {
+   "kids": 5239,
+   "adults": 11823,
+   "covered": 1,
+   "asthma": 1138,
+   "rate": 9.6
+  },
+  "1007332": {
+   "kids": 7700,
+   "adults": 18834,
+   "covered": 1,
+   "asthma": 2112,
+   "rate": 11.2
+  },
+  "1007341": {
+   "kids": 2695,
+   "adults": 7206,
+   "covered": 1,
+   "asthma": 766,
+   "rate": 10.6
+  },
+  "1007345": {
+   "kids": 2558,
+   "adults": 9323,
+   "covered": 1,
+   "asthma": 961,
+   "rate": 10.3
+  },
+  "1007520": {
+   "kids": 4174,
+   "adults": 16151,
+   "covered": 1,
+   "asthma": 1948,
+   "rate": 12.1
+  },
+  "1007585": {
+   "kids": 10021,
+   "adults": 43444,
+   "covered": 1,
+   "asthma": 5228,
+   "rate": 12
+  },
+  "1007588": {
+   "kids": 3962,
+   "adults": 10499,
+   "covered": 1,
+   "asthma": 1171,
+   "rate": 11.2
+  },
+  "1007610": {
+   "kids": 245,
+   "adults": 898,
+   "covered": 1,
+   "asthma": 112,
+   "rate": 12.4
+  },
+  "1007615": {
+   "kids": 4725,
+   "adults": 16059,
+   "covered": 1,
+   "asthma": 1816,
+   "rate": 11.3
+  },
+  "1007624": {
+   "kids": 8184,
+   "adults": 21688,
+   "covered": 1,
+   "asthma": 2875,
+   "rate": 13.3
+  },
+  "1007630": {
+   "kids": 5947,
+   "adults": 28424,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1007631": {
+   "kids": 7638,
+   "adults": 20492,
+   "covered": 1,
+   "asthma": 2403,
+   "rate": 11.7
+  },
+  "1007668": {
+   "kids": 353,
+   "adults": 1758,
+   "covered": 1,
+   "asthma": 172,
+   "rate": 9.8
+  },
+  "1007672": {
+   "kids": 1126,
+   "adults": 2989,
+   "covered": 1,
+   "asthma": 313,
+   "rate": 10.5
+  },
+  "1007674": {
+   "kids": 913,
+   "adults": 2920,
+   "covered": 1,
+   "asthma": 358,
+   "rate": 12.3
+  },
+  "1007681": {
+   "kids": 166,
+   "adults": 524,
+   "covered": 1,
+   "asthma": 62,
+   "rate": 11.8
+  },
+  "1007683": {
+   "kids": 525,
+   "adults": 1172,
+   "covered": 1,
+   "asthma": 164,
+   "rate": 14
+  },
+  "1007684": {
+   "kids": 340,
+   "adults": 1227,
+   "covered": 1,
+   "asthma": 125,
+   "rate": 10.2
+  },
+  "1007688": {
+   "kids": 2359,
+   "adults": 9797,
+   "covered": 1,
+   "asthma": 1181,
+   "rate": 12.1
+  },
+  "1007689": {
+   "kids": 19209,
+   "adults": 67373,
+   "covered": 1,
+   "asthma": 8188,
+   "rate": 12.2
+  },
+  "1007691": {
+   "kids": 5683,
+   "adults": 21656,
+   "covered": 1,
+   "asthma": 2380,
+   "rate": 11
+  },
+  "1007693": {
+   "kids": 3804,
+   "adults": 12183,
+   "covered": 1,
+   "asthma": 1234,
+   "rate": 10.1
+  },
+  "1007699": {
+   "kids": 7,
+   "adults": 38,
+   "covered": 1,
+   "asthma": 4,
+   "rate": 9.3
+  },
+  "1007706": {
+   "kids": 910,
+   "adults": 2730,
+   "covered": 1,
+   "asthma": 295,
+   "rate": 10.8
+  },
+  "1007709": {
+   "kids": 5578,
+   "adults": 12536,
+   "covered": 1,
+   "asthma": 1509,
+   "rate": 12
+  },
+  "1007711": {
+   "kids": 469,
+   "adults": 2026,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1007722": {
+   "kids": 491,
+   "adults": 2157,
+   "covered": 1,
+   "asthma": 250,
+   "rate": 11.6
+  },
+  "1007727": {
+   "kids": 123,
+   "adults": 424,
+   "covered": 1,
+   "asthma": 44,
+   "rate": 10.4
+  },
+  "1007744": {
+   "kids": 38,
+   "adults": 308,
+   "covered": 1,
+   "asthma": 38,
+   "rate": 12.2
+  },
+  "1007745": {
+   "kids": 1737,
+   "adults": 6604,
+   "covered": 1,
+   "asthma": 830,
+   "rate": 12.6
+  },
+  "1007753": {
+   "kids": 2397,
+   "adults": 9731,
+   "covered": 1,
+   "asthma": 1185,
+   "rate": 12.2
+  },
+  "1007780": {
+   "kids": 17051,
+   "adults": 56608,
+   "covered": 1,
+   "asthma": 5367,
+   "rate": 9.5
+  },
+  "1007797": {
+   "kids": 2510,
+   "adults": 7486,
+   "covered": 1,
+   "asthma": 834,
+   "rate": 11.1
+  },
+  "1007800": {
+   "kids": 21905,
+   "adults": 52294,
+   "covered": 1,
+   "asthma": 5222,
+   "rate": 10
+  },
+  "1007801": {
+   "kids": 7338,
+   "adults": 23106,
+   "covered": 1,
+   "asthma": 3260,
+   "rate": 14.1
+  },
+  "1007812": {
+   "kids": 188,
+   "adults": 831,
+   "covered": 1,
+   "asthma": 93,
+   "rate": 11.2
+  },
+  "1007813": {
+   "kids": 152,
+   "adults": 604,
+   "covered": 1,
+   "asthma": 71,
+   "rate": 11.8
+  },
+  "1007815": {
+   "kids": 1,
+   "adults": 19,
+   "covered": 1,
+   "asthma": 2,
+   "rate": 11.5
+  },
+  "1007816": {
+   "kids": 7784,
+   "adults": 28231,
+   "covered": 1,
+   "asthma": 2847,
+   "rate": 10.1
+  },
+  "1007817": {
+   "kids": 2228,
+   "adults": 6693,
+   "covered": 1,
+   "asthma": 608,
+   "rate": 9.1
+  },
+  "1007822": {
+   "kids": 3043,
+   "adults": 10697,
+   "covered": 1,
+   "asthma": 1085,
+   "rate": 10.1
+  },
+  "1007831": {
+   "kids": 1790,
+   "adults": 5665,
+   "covered": 1,
+   "asthma": 719,
+   "rate": 12.7
+  },
+  "1007833": {
+   "kids": 254,
+   "adults": 819,
+   "covered": 1,
+   "asthma": 92,
+   "rate": 11.2
+  },
+  "1007835": {
+   "kids": 465,
+   "adults": 1259,
+   "covered": 1,
+   "asthma": 114,
+   "rate": 9.1
+  },
+  "1007852": {
+   "kids": 1818,
+   "adults": 4345,
+   "covered": 1,
+   "asthma": 474,
+   "rate": 10.9
+  },
+  "1007855": {
+   "kids": 4085,
+   "adults": 17190,
+   "covered": 1,
+   "asthma": 1599,
+   "rate": 9.3
+  },
+  "1007856": {
+   "kids": 23555,
+   "adults": 100091,
+   "covered": 1,
+   "asthma": 10374,
+   "rate": 10.4
+  },
+  "1007857": {
+   "kids": 31447,
+   "adults": 130867,
+   "covered": 1,
+   "asthma": 10764,
+   "rate": 8.2
+  },
+  "1007878": {
+   "kids": 1066,
+   "adults": 3375,
+   "covered": 1,
+   "asthma": 365,
+   "rate": 10.8
+  },
+  "1007880": {
+   "kids": 191,
+   "adults": 711,
+   "covered": 1,
+   "asthma": 81,
+   "rate": 11.4
+  },
+  "1007889": {
+   "kids": 964,
+   "adults": 3586,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1007890": {
+   "kids": 1016,
+   "adults": 3176,
+   "covered": 1,
+   "asthma": 328,
+   "rate": 10.3
+  },
+  "1007893": {
+   "kids": 615,
+   "adults": 3036,
+   "covered": 1,
+   "asthma": 301,
+   "rate": 9.9
+  },
+  "1007896": {
+   "kids": 5940,
+   "adults": 17776,
+   "covered": 1,
+   "asthma": 2198,
+   "rate": 12.4
+  },
+  "1007897": {
+   "kids": 99,
+   "adults": 348,
+   "covered": 1,
+   "asthma": 37,
+   "rate": 10.7
+  },
+  "1007898": {
+   "kids": 151,
+   "adults": 615,
+   "covered": 1,
+   "asthma": 71,
+   "rate": 11.5
+  },
+  "1007901": {
+   "kids": 12255,
+   "adults": 37472,
+   "covered": 1,
+   "asthma": 4986,
+   "rate": 13.3
+  },
+  "1007969": {
+   "kids": 1247,
+   "adults": 8277,
+   "covered": 1,
+   "asthma": 957,
+   "rate": 11.6
+  },
+  "1007976": {
+   "kids": 139,
+   "adults": 862,
+   "covered": 1,
+   "asthma": 103,
+   "rate": 12
+  },
+  "1007987": {
+   "kids": 471,
+   "adults": 1982,
+   "covered": 1,
+   "asthma": 237,
+   "rate": 11.9
+  },
+  "1007989": {
+   "kids": 1,
+   "adults": 2,
+   "covered": 1,
+   "asthma": 0,
+   "rate": 13.4
+  },
+  "1007992": {
+   "kids": 8019,
+   "adults": 28779,
+   "covered": 1,
+   "asthma": 2920,
+   "rate": 10.1
+  },
+  "1008180": {
+   "kids": 160,
+   "adults": 563,
+   "covered": 1,
+   "asthma": 72,
+   "rate": 12.8
+  },
+  "1008215": {
+   "kids": 6721,
+   "adults": 20517,
+   "covered": 1,
+   "asthma": 1823,
+   "rate": 8.9
+  },
+  "1008252": {
+   "kids": 7236,
+   "adults": 29266,
+   "covered": 1,
+   "asthma": 3016,
+   "rate": 10.3
+  },
+  "1008269": {
+   "kids": 3476,
+   "adults": 10434,
+   "covered": 1,
+   "asthma": 1458,
+   "rate": 14
+  },
+  "1009925": {
+   "kids": 1572,
+   "adults": 4751,
+   "covered": 1,
+   "asthma": 518,
+   "rate": 10.9
+  },
+  "1010392": {
+   "kids": 277,
+   "adults": 981,
+   "covered": 1,
+   "asthma": 116,
+   "rate": 11.8
+  },
+  "1011037": {
+   "kids": 3954,
+   "adults": 15155,
+   "covered": 1,
+   "asthma": 1852,
+   "rate": 12.2
+  },
+  "1011256": {
+   "kids": 9863,
+   "adults": 21234,
+   "covered": 1,
+   "asthma": 2360,
+   "rate": 11.1
+  },
+  "1011371": {
+   "kids": 664,
+   "adults": 2308,
+   "covered": 1,
+   "asthma": 222,
+   "rate": 9.6
+  },
+  "1011487": {
+   "kids": 1240,
+   "adults": 6133,
+   "covered": 0,
+   "asthma": null,
+   "rate": null
+  },
+  "1012058": {
+   "kids": 479,
+   "adults": 1907,
+   "covered": 1,
+   "asthma": 206,
+   "rate": 10.8
+  },
+  "1013633": {
+   "kids": 2363,
+   "adults": 7247,
+   "covered": 1,
+   "asthma": 789,
+   "rate": 10.9
+  },
+  "1013940": {
+   "kids": 1529,
+   "adults": 5040,
+   "covered": 0.27,
+   "asthma": null,
+   "rate": null
+  },
+  "1014304": {
+   "kids": 4233,
+   "adults": 12785,
+   "covered": 1,
+   "asthma": 1644,
+   "rate": 12.9
+  }
+ }
+}

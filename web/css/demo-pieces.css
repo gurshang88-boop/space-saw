@@ -1,0 +1,106 @@
+/* The gap: what they said, and what space saw */
+.duel { display: grid; justify-items: start; gap: 1.6rem; width: 43vw; }
+.duel > div { display: grid; justify-items: start; width: 100%; animation: wipe 560ms var(--snap) both; }
+.duel > .seen { animation-delay: 220ms; }
+.duel p { padding: 0.1em 0.45em; background: #000; font: 700 clamp(1.1rem, 1.9vw, 2.2rem)/1.3 var(--display); letter-spacing: -0.02em; }
+.duel b { padding: 0 0.12em 0.04em 0.08em; background: #fff; color: #000; font: 900 clamp(4rem, 13vw, 17rem)/0.98 var(--display); letter-spacing: -0.065em; }
+.duel .seen b { background: var(--gas); }
+.duel .seen[data-waiting] :is(b, i) { visibility: hidden; }
+.duel i { height: 1.5vw; margin-top: 0.5rem; background: #fff; width: calc(93vw * var(--share, 0)); }
+.duel .seen i { background: var(--gas); }
+.duel small { padding: 0.15em 0.6em; background: #000; font-size: clamp(1rem, 1.42vw, 1.7rem); font-weight: 500; }
+
+.people { display: block; width: 100%; height: 100%; }
+
+/* Bars that race across the screen */
+.bars { height: 100%; padding: 4.5vh var(--edge) 8.5vh; display: grid; align-content: center; gap: 3.4vh; }
+.bars h3, .list h3, .others h3 { font: 900 clamp(1.8rem, 3.9vw, 5rem)/1.02 var(--display); letter-spacing: -0.045em; text-wrap: balance; animation: wipe 560ms var(--snap) 200ms both; }
+.bars section { display: grid; gap: 1.4vh; }
+.bars header { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; }
+.bars h4 { font: 700 clamp(1.05rem, 1.9vw, 2.3rem)/1.2 var(--display); letter-spacing: -0.02em; }
+.bars strong { font: 900 clamp(1.8rem, 4.2vw, 5.4rem)/0.9 var(--display); letter-spacing: -0.05em; }
+.race { display: grid; grid-template-columns: 15vw 1fr; align-items: center; gap: 1.2vw; animation: appear 300ms var(--wait) both; }
+.race > span { font-size: clamp(0.95rem, 1.35vw, 1.6rem); font-weight: 600; line-height: 1.2; text-align: right; }
+.race > div { display: flex; align-items: center; gap: 1vw; min-width: 0; }
+.race i { flex: none; height: 6.6vh; width: calc((100% - 11vw) * var(--share)); min-width: 4px; animation: grow 1100ms cubic-bezier(0.16, 1, 0.3, 1) var(--wait) both; }
+.race i.white { background: #fff; }
+.race i.gas { background: var(--gas); }
+.race i.gray { background: #6e6e6e; }
+.race b { font: 900 clamp(1.5rem, 3.5vw, 4.4rem)/1 var(--display); letter-spacing: -0.05em; }
+.bars[data-groups="1"] { gap: 5vh; }
+.bars[data-groups="1"] section { gap: 2.6vh; }
+.bars[data-groups="1"] .race i { height: 13vh; }
+.bars[data-groups="1"] .race b { font-size: clamp(2rem, 5.6vw, 7rem); }
+.bars[data-groups="1"] .race i { width: calc((100% - 18vw) * var(--share)); }
+
+/* Two counts, one dot each */
+.spots { height: 100%; display: grid; grid-template-columns: 1fr 1.5fr; }
+.spots section { padding: 7vh 3vw 8vh var(--edge); display: grid; align-content: start; gap: 1.4vh; animation: wipe 620ms var(--snap) var(--wait) both; }
+.spots .white { background: #fff; color: #000; }
+.spots .gas { background: var(--gas); color: #000; }
+.spots b { font: 900 clamp(6rem, 25vw, 30rem)/0.8 var(--display); letter-spacing: -0.07em; margin-left: -0.04em; }
+.spots p { max-width: 24ch; font: 700 clamp(1.1rem, 1.9vw, 2.3rem)/1.18 var(--display); letter-spacing: -0.02em; margin-top: 1.5vh; }
+.spots div { display: flex; flex-wrap: wrap; gap: 0.7vw; margin-top: 1vh; }
+.spots i { width: 2.1vw; height: 2.1vw; border-radius: 50%; background: #000; animation: drop 340ms cubic-bezier(0.2, 1.6, 0.4, 1) calc(var(--wait) + 420ms) both; }
+@keyframes drop { from { scale: 0; } }
+
+/* Who else does this */
+.others { height: 100%; padding: 3vh var(--edge); display: grid; align-content: center; gap: 2.4vh; }
+.others table { width: 100%; border-collapse: collapse; }
+.others thead th { padding: 1.3vh 0.6rem; font-size: clamp(0.95rem, 1.35vw, 1.6rem); font-weight: 700; line-height: 1.15; vertical-align: bottom; width: 12.5%; }
+.others thead a { text-decoration-color: #777; text-underline-offset: 0.25em; }
+.others tbody :is(th, td:not(.ours)) { animation: appear 380ms var(--wait) both; }
+.others tbody th { text-align: left; font: 700 clamp(1.05rem, 2vw, 2.4rem)/1.15 var(--display); letter-spacing: -0.025em; }
+.others tbody :is(th, td) { border-top: 1px solid var(--faint); padding: 1.65vh 0.4rem 1.65vh 0; }
+.others td { text-align: center; }
+.others .ours { background: #fff; color: #000; }
+.others thead .ours { font-size: clamp(1.1rem, 2vw, 2.4rem); font-weight: 900; }
+.others i { display: inline-block; width: 1.9vw; height: 1.9vw; min-width: 1rem; min-height: 1rem; vertical-align: middle; }
+.others .yes { background: currentColor; clip-path: polygon(14% 50%, 0 65%, 38% 100%, 100% 22%, 85% 8%, 37% 71%); }
+.others .ours .yes { animation: drop 380ms cubic-bezier(0.2, 1.6, 0.4, 1) calc(var(--wait) + 200ms) both; }
+.others .no { width: 0.9rem; min-width: 0; height: 2px; min-height: 0; background: #666; }
+.others .ours .no { background: #999; }
+.others p { color: var(--dim); font-size: clamp(0.9rem, 1.15vw, 1.3rem); }
+
+/* Next steps, and what we showed */
+.list { height: 100%; display: grid; align-content: center; gap: 3.4vh; }
+.cover .list { padding: 3vh var(--edge); }
+.list :is(ol, ul) { list-style: none; padding: 0; display: grid; }
+.list li { display: grid; grid-template-columns: 5.2vw 1fr; align-items: center; column-gap: 1.2vw; animation: wipe 620ms var(--snap) var(--wait) both; }
+.list b { font: 800 clamp(1.4rem, 3.1vw, 3.9rem)/1.08 var(--display); letter-spacing: -0.04em; }
+.list p { grid-column: 2; font-size: clamp(0.98rem, 1.35vw, 1.6rem); color: var(--dim); line-height: 1.35; }
+.list em { grid-row: 1 / span 2; font: 900 4.6vw/1 var(--display); letter-spacing: -0.06em; font-style: normal; text-align: center; }
+.wide .list { width: 60vw; }
+.wide .list h3 { justify-self: start; padding: 0.04em 0.24em 0.1em; background: #fff; color: #000; }
+.wide .list li { justify-self: start; background: #000; padding: 1.5vh 1.2vw; margin-top: 0.7vh; }
+.list.checked li { grid-template-columns: 5.2vw 25vw 1fr; padding: 2.1vh 0; border-top: 1px solid var(--faint); }
+.list.checked p { grid-column: 3; color: #fff; font-size: clamp(1rem, 1.55vw, 1.9rem); }
+.list.checked i { width: 3.4vw; height: 3.4vw; background: #fff; display: grid; place-items: center; }
+.list.checked i::before { content: ""; width: 64%; height: 64%; background: #000; clip-path: polygon(14% 50%, 0 65%, 38% 100%, 100% 22%, 85% 8%, 37% 71%); animation: drop 380ms cubic-bezier(0.2, 1.6, 0.4, 1) calc(var(--wait) + 460ms) both; }
+
+@media (max-width: 900px) {
+  .duel { width: auto; gap: 0.7rem; }
+  .duel b { font-size: 24vw; }
+  .duel i { width: calc(91vw * var(--share, 0)); height: 0.7rem; }
+  .bars { gap: 2.4vh; padding: 1rem 1rem 6rem; }
+  .race, .bars[data-groups="1"] .race { grid-template-columns: 1fr; gap: 0.2rem; }
+  .race > span { text-align: left; }
+  .race i, .bars[data-groups="1"] .race i { height: 1.9rem; width: calc((100% - 24vw) * var(--share)); }
+  .bars[data-groups="1"] .race b { font-size: 2rem; }
+  .spots { grid-template-columns: 1fr; grid-template-rows: 1fr 1.7fr; }
+  .spots section { padding: 1.2rem 1rem; }
+  .spots b { font-size: 26vw; }
+  .spots i { width: 0.95rem; height: 0.95rem; }
+  .spots div { gap: 0.35rem; }
+  .others { padding: 0.8rem 1rem; gap: 0.8rem; }
+  .others thead th { font-size: 0.72rem; padding: 0.4rem 0.15rem; }
+  .others thead .ours { font-size: 0.85rem; }
+  .others tbody th { font-size: 0.92rem; }
+  .others p { font-size: 0.8rem; }
+  .list { gap: 1.4vh; }
+  .wide .list { width: auto; }
+  .list li, .list.checked li { grid-template-columns: 2.4rem 1fr; column-gap: 0.7rem; padding: 0.6rem 0.4rem; }
+  .list em { font-size: 1.9rem; }
+  .list.checked p { grid-column: 2; font-size: 0.92rem; }
+  .list.checked i { width: 1.7rem; height: 1.7rem; grid-row: 1 / span 2; }
+}

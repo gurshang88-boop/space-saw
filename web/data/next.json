@@ -1,0 +1,1400 @@
+{
+ "story": "Most landfills have no public measurement from above. A computer learned from 284 that do, and guessed which of the others leak the most. This list is about the most gas, not the biggest gap.",
+ "howTested": [
+  "It learned from 284 landfills in 43 states where gas was measured from above. It looks at how much gas the trash should make by EPA’s formula, how much trash comes in, what the landfill tells EPA, and how rainy and warm it is. It is never told where gas was seen or how often anyone looked.",
+  "To test it, we hid whole states, let it learn from the rest, and had it guess the hidden ones. We did that 10 times, with the states grouped differently each time.",
+  "The 50 landfills it said to check first had 36% of all the measured gas. Going by the reports finds 25%, picking at random 18%, and a perfect list 49%.",
+  "We also ran a second test. We had missed 44 measured landfills at first, because the spot in EPA’s gas reports is more than a mile off. So we let it learn from the other 240 only, and guess those 44. The first 9 it picked had 49% of their gas. Going by the reports finds 28%, and a perfect list 55%. That is a small test, so the one above counts more.",
+  "We also asked a separate satellite, Europe’s Sentinel-5P, about landfills nobody has measured. It is blurry, so we added up 8 years. It sees 2.2 times the average gas at our first 50 picks. Going by the reports, it is 2.0 times.",
+  "One guess is usually off by about 2.0 times, up or down. The reports are off by about 2.1 times. So trust the order more than the number. The real number lands between the low and the high one about 8 times out of 10.",
+  "It only learned from landfills where gas was seen, so it cannot tell when a landfill leaks nothing. We have no list of places where people looked and saw nothing.",
+  "Two single EPA numbers do nearly as well on their own. We are probably ahead of them, but it is not certain.",
+  "We checked Carbon Mapper and NASA. Someone else may have measured one of these and not made it public.",
+  "We left out 288 landfills that look like nothing it learned from."
+ ],
+ "score": {
+  "big": "36%",
+  "others": "Going by the reports finds 25%. Picking at random finds 18%.",
+  "says": "of all the measured gas was at the 50 landfills it said to check first. Going by the reports finds 25%. Picking at random finds 18%.",
+  "checked": 50,
+  "rows": [
+   {
+    "name": "model",
+    "says": "Our model",
+    "found": {
+     "mean": 0.3563,
+     "low": 0.3415,
+     "high": 0.3673
+    },
+    "top": {
+     "mean": 40.1,
+     "low": 38,
+     "high": 42
+    },
+    "rank": {
+     "mean": 0.515,
+     "low": 0.4904,
+     "high": 0.5263
+    },
+    "miss": {
+     "mean": 1.954,
+     "low": 1.879,
+     "high": 2.019
+    }
+   },
+   {
+    "name": "reported",
+    "says": "Same as reported",
+    "found": {
+     "mean": 0.2533,
+     "low": 0.2533,
+     "high": 0.2533
+    },
+    "top": {
+     "mean": 32,
+     "low": 32,
+     "high": 32
+    },
+    "rank": {
+     "mean": 0.347,
+     "low": 0.347,
+     "high": 0.347
+    },
+    "miss": {
+     "mean": 2.11,
+     "low": 2.11,
+     "high": 2.11
+    }
+   },
+   {
+    "name": "average",
+    "says": "Same as the average landfill",
+    "found": {
+     "mean": 0.1761,
+     "low": 0.1761,
+     "high": 0.1761
+    },
+    "top": {
+     "mean": 17.75,
+     "low": 17.75,
+     "high": 17.75
+    },
+    "rank": {
+     "mean": 0,
+     "low": 0,
+     "high": 0
+    },
+    "miss": {
+     "mean": 2.252,
+     "low": 2.209,
+     "high": 2.282
+    }
+   },
+   {
+    "name": "reportedTimes",
+    "says": "Reported times one number",
+    "found": {
+     "mean": 0.2481,
+     "low": 0.2463,
+     "high": 0.2533
+    },
+    "top": {
+     "mean": 32.3,
+     "low": 32,
+     "high": 33
+    },
+    "rank": {
+     "mean": 0.3406,
+     "low": 0.3367,
+     "high": 0.3429
+    },
+    "miss": {
+     "mean": 2.113,
+     "low": 2.095,
+     "high": 2.13
+    }
+   },
+   {
+    "name": "reportedLine",
+    "says": "A straight line on reported",
+    "found": {
+     "mean": 0.2452,
+     "low": 0.2322,
+     "high": 0.2552
+    },
+    "top": {
+     "mean": 31.9,
+     "low": 31,
+     "high": 33
+    },
+    "rank": {
+     "mean": 0.3191,
+     "low": 0.3091,
+     "high": 0.3316
+    },
+    "miss": {
+     "mean": 2.013,
+     "low": 1.983,
+     "high": 2.047
+    }
+   },
+   {
+    "name": "higherTimes",
+    "says": "Higher of its two EPA answers, times one number",
+    "found": {
+     "mean": 0.3222,
+     "low": 0.3158,
+     "high": 0.3334
+    },
+    "top": {
+     "mean": 36.9,
+     "low": 36,
+     "high": 38
+    },
+    "rank": {
+     "mean": 0.4342,
+     "low": 0.4292,
+     "high": 0.4383
+    },
+    "miss": {
+     "mean": 2.01,
+     "low": 1.983,
+     "high": 2.036
+    }
+   },
+   {
+    "name": "madeTimes",
+    "says": "Gas its trash makes by EPA’s formula, times one number",
+    "found": {
+     "mean": 0.298,
+     "low": 0.2929,
+     "high": 0.3104
+    },
+    "top": {
+     "mean": 36,
+     "low": 36,
+     "high": 36
+    },
+    "rank": {
+     "mean": 0.4529,
+     "low": 0.4482,
+     "high": 0.4588
+    },
+    "miss": {
+     "mean": 2.088,
+     "low": 2.059,
+     "high": 2.124
+    }
+   }
+  ],
+  "luck": {
+   "rank": 0,
+   "top": 17.75,
+   "found": 0.1761
+  },
+  "perfect": 0.4908,
+  "inside": {
+   "mean": 0.7923,
+   "low": 0.7782,
+   "high": 0.8063
+  },
+  "blind": {
+   "landfills": 44,
+   "checked": 9,
+   "quarter": 11,
+   "rows": [
+    {
+     "name": "model",
+     "says": "Our model",
+     "miss": 1.876,
+     "rank": 0.5363,
+     "top": 8,
+     "found": 0.4906
+    },
+    {
+     "name": "reported",
+     "says": "Same as reported",
+     "miss": 1.951,
+     "rank": 0.4434,
+     "top": 4,
+     "found": 0.2783
+    },
+    {
+     "name": "average",
+     "says": "Same as the average landfill",
+     "miss": 2.543,
+     "rank": 0,
+     "top": 2.75,
+     "found": 0.2045
+    },
+    {
+     "name": "reportedTimes",
+     "says": "Reported times one number",
+     "miss": 1.925,
+     "rank": 0.4434,
+     "top": 4,
+     "found": 0.2783
+    },
+    {
+     "name": "reportedLine",
+     "says": "A straight line on reported",
+     "miss": 2.075,
+     "rank": 0.4434,
+     "top": 4,
+     "found": 0.2783
+    },
+    {
+     "name": "higherTimes",
+     "says": "Higher of its two EPA answers, times one number",
+     "miss": 2.095,
+     "rank": 0.4797,
+     "top": 6,
+     "found": 0.4367
+    },
+    {
+     "name": "madeTimes",
+     "says": "Gas its trash makes by EPA’s formula, times one number",
+     "miss": 2.291,
+     "rank": 0.4679,
+     "top": 7,
+     "found": 0.386
+    }
+   ],
+   "luck": {
+    "rank": 0,
+    "top": 2.75,
+    "found": 0.2045
+   },
+   "perfect": 0.55,
+   "learnedFrom": 240,
+   "inside": 35,
+   "wins": {
+    "reported": {
+     "found": {
+      "low": -0.01186,
+      "middle": 0.167,
+      "high": 0.3166,
+      "better": 0.9375
+     },
+     "rank": {
+      "low": -0.2617,
+      "middle": 0.08478,
+      "high": 0.4022,
+      "better": 0.6595
+     },
+     "miss": {
+      "low": -0.2957,
+      "middle": 0.03486,
+      "high": 0.3816,
+      "better": 0.5315
+     }
+    },
+    "higherTimes": {
+     "found": {
+      "low": -0.0119,
+      "middle": 0.04991,
+      "high": 0.1526,
+      "better": 0.9045
+     },
+     "rank": {
+      "low": -0.09034,
+      "middle": 0.05681,
+      "high": 0.2248,
+      "better": 0.7525
+     },
+     "miss": {
+      "low": -0.1156,
+      "middle": 0.2394,
+      "high": 0.9068,
+      "better": 0.862
+     }
+    }
+   }
+  }
+ },
+ "learnedFrom": 284,
+ "tested": {
+  "states": 43,
+  "splits": 10,
+  "neverSeen": 44
+ },
+ "neverMeasured": 755,
+ "landfills": [
+  {
+   "id": 1007879,
+   "name": "Turnkey Recycling and Environmental Enterprise",
+   "city": "Gonic",
+   "state": "NH",
+   "reported": 592,
+   "lat": 43.2448,
+   "lon": -70.9695,
+   "guess": 1300,
+   "low": 350,
+   "high": 4100,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 12674
+  },
+  {
+   "id": 1007820,
+   "name": "Palm Beach County Landfill",
+   "city": "West Palm Beach",
+   "state": "FL",
+   "reported": 1490,
+   "lat": 26.763,
+   "lon": -80.137436,
+   "guess": 1200,
+   "low": 330,
+   "high": 3800,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 42712
+  },
+  {
+   "id": 1010596,
+   "name": "Tunnel Hill Reclamation Landfill",
+   "city": "New Lexington",
+   "state": "OH",
+   "reported": 620,
+   "lat": 39.732232,
+   "lon": -82.138502,
+   "guess": 1100,
+   "low": 300,
+   "high": 3500,
+   "why": [
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 1926
+  },
+  {
+   "id": 1003269,
+   "name": "Meadow Branch Landfill",
+   "city": "Athens",
+   "state": "TN",
+   "reported": 595,
+   "lat": 35.482017,
+   "lon": -84.679106,
+   "guess": 940,
+   "low": 270,
+   "high": 3100,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "EPA’s other way of counting gives it a much higher number"
+   ],
+   "people": 2189
+  },
+  {
+   "id": 1007088,
+   "name": "Shoosmith Landfill",
+   "city": "Chester",
+   "state": "VA",
+   "reported": 343,
+   "lat": 37.35109,
+   "lon": -77.49563,
+   "guess": 940,
+   "low": 260,
+   "high": 3100,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 26679
+  },
+  {
+   "id": 1003787,
+   "name": "Franklin County Landfill",
+   "city": "Grove City",
+   "state": "OH",
+   "reported": 1277,
+   "lat": 39.842015,
+   "lon": -83.110295,
+   "guess": 810,
+   "low": 230,
+   "high": 2600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Its numbers at EPA are already high"
+   ],
+   "people": 18095,
+   "alsoSeen": {
+    "kg": 1500,
+    "give": 450
+   }
+  },
+  {
+   "id": 1007798,
+   "name": "R and B (Banks) Landfill",
+   "city": "Homer",
+   "state": "GA",
+   "reported": 318,
+   "lat": 34.35184,
+   "lon": -83.42719,
+   "guess": 720,
+   "low": 200,
+   "high": 2400,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "EPA’s other way of counting gives it a much higher number"
+   ],
+   "people": 1365,
+   "alsoSeen": {
+    "kg": 940,
+    "give": 240
+   }
+  },
+  {
+   "id": 1003100,
+   "name": "Modern Landfill",
+   "city": "York",
+   "state": "PA",
+   "reported": 368,
+   "lat": 39.960561,
+   "lon": -76.5925,
+   "guess": 710,
+   "low": 200,
+   "high": 2300,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 18597
+  },
+  {
+   "id": 1011032,
+   "name": "Twin Oaks Landfill",
+   "city": "Anderson",
+   "state": "TX",
+   "reported": 1333,
+   "lat": 30.601676,
+   "lon": -96.15334,
+   "guess": 670,
+   "low": 190,
+   "high": 2200,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Has taken in a lot of trash every year",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 595
+  },
+  {
+   "id": 1007875,
+   "name": "Magnolia Landfill",
+   "city": "Summerdale",
+   "state": "AL",
+   "reported": 1185,
+   "lat": 30.443309,
+   "lon": -87.774276,
+   "guess": 670,
+   "low": 190,
+   "high": 2200,
+   "why": [
+    "Rainy place, so trash rots faster",
+    "Its numbers at EPA are already high",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 6913
+  },
+  {
+   "id": 1007645,
+   "name": "Alliance Landfill",
+   "city": "Taylor",
+   "state": "PA",
+   "reported": 240,
+   "lat": 41.3965,
+   "lon": -75.7375,
+   "guess": 630,
+   "low": 180,
+   "high": 2000,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 32352
+  },
+  {
+   "id": 1001643,
+   "name": "Greentree Landfill",
+   "city": "Kersey",
+   "state": "PA",
+   "reported": 163,
+   "lat": 41.29914,
+   "lon": -78.66866,
+   "guess": 630,
+   "low": 180,
+   "high": 2000,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 1020
+  },
+  {
+   "id": 1002552,
+   "name": "American Environmental Landfill",
+   "city": "Sand Springs",
+   "state": "OK",
+   "reported": 1402,
+   "lat": 36.163345,
+   "lon": -96.188988,
+   "guess": 620,
+   "low": 180,
+   "high": 2000,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Has taken in a lot of trash every year",
+    "Its trash makes a lot of gas, going by EPA’s formula"
+   ],
+   "people": 3448
+  },
+  {
+   "id": 1007638,
+   "name": "Twin Bridges Landfill",
+   "city": "Danville",
+   "state": "IN",
+   "reported": 420,
+   "lat": 39.7507,
+   "lon": -86.5006,
+   "guess": 620,
+   "low": 170,
+   "high": 2000,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Its numbers at EPA are already high"
+   ],
+   "people": 13924
+  },
+  {
+   "id": 1007094,
+   "name": "Boyd County Landfill",
+   "city": "Ashland",
+   "state": "KY",
+   "reported": 1696,
+   "lat": 38.37327,
+   "lon": -82.75861,
+   "guess": 620,
+   "low": 170,
+   "high": 2000,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Its numbers at EPA are already high",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 2556
+  },
+  {
+   "id": 1003569,
+   "name": "Superior Landfill and Recycling Center",
+   "city": "Savannah",
+   "state": "GA",
+   "reported": 316,
+   "lat": 32.025,
+   "lon": -81.28,
+   "guess": 620,
+   "low": 170,
+   "high": 2000,
+   "why": [
+    "Has taken in a lot of trash every year",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 18525
+  },
+  {
+   "id": 1002475,
+   "name": "Golden Triangle Landfill",
+   "city": "Beaumont",
+   "state": "TX",
+   "reported": 199,
+   "lat": 29.993334,
+   "lon": -94.169167,
+   "guess": 610,
+   "low": 170,
+   "high": 2000,
+   "why": [
+    "Rainy place, so trash rots faster",
+    "EPA’s other way of counting gives it a much higher number",
+    "Its trash makes a lot of gas, going by EPA’s formula"
+   ],
+   "people": 2304
+  },
+  {
+   "id": 1007680,
+   "name": "Brunswick Waste Management Facility",
+   "city": "Lawrenceville",
+   "state": "VA",
+   "reported": 261,
+   "lat": 36.745,
+   "lon": -77.8035,
+   "guess": 600,
+   "low": 170,
+   "high": 2000,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 3813
+  },
+  {
+   "id": 1007583,
+   "name": "Charles City County Landfill",
+   "city": "Charles City",
+   "state": "VA",
+   "reported": 298,
+   "lat": 37.433333,
+   "lon": -77.126976,
+   "guess": 600,
+   "low": 170,
+   "high": 1900,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "EPA’s other way of counting gives it a much higher number"
+   ],
+   "people": 2097
+  },
+  {
+   "id": 1000010,
+   "name": "Santa Rosa Central Landfill",
+   "city": "Milton",
+   "state": "FL",
+   "reported": 896,
+   "lat": 30.5804,
+   "lon": -87.0621,
+   "guess": 590,
+   "low": 170,
+   "high": 1900,
+   "why": [
+    "Rainy place, so trash rots faster",
+    "Its numbers at EPA are already high",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 16475
+  },
+  {
+   "id": 1006119,
+   "name": "New Hanover County Secure Landfill",
+   "city": "Wilmington",
+   "state": "NC",
+   "reported": 217,
+   "lat": 34.32188,
+   "lon": -77.99312,
+   "guess": 580,
+   "low": 160,
+   "high": 1900,
+   "why": [
+    "Rainy place, so trash rots faster",
+    "Has taken in a lot of trash every year",
+    "EPA’s other way of counting gives it a much higher number"
+   ],
+   "people": 721
+  },
+  {
+   "id": 1007724,
+   "name": "DeKalb County Landfill",
+   "city": "Dekalb",
+   "state": "IL",
+   "reported": 574,
+   "lat": 41.897846,
+   "lon": -88.685484,
+   "guess": 580,
+   "low": 160,
+   "high": 1900,
+   "why": [
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 5015
+  },
+  {
+   "id": 1006292,
+   "name": "North Dade Landfill",
+   "city": "Miami",
+   "state": "FL",
+   "reported": 641,
+   "lat": 25.967609,
+   "lon": -80.286747,
+   "guess": 570,
+   "low": 160,
+   "high": 1900,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Warm place, so trash rots faster",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 202540
+  },
+  {
+   "id": 1007298,
+   "name": "Middlesex County Landfill",
+   "city": "East Brunswick",
+   "state": "NJ",
+   "reported": 598,
+   "lat": 40.474236,
+   "lon": -74.394844,
+   "guess": 560,
+   "low": 160,
+   "high": 1800,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 107628
+  },
+  {
+   "id": 1002010,
+   "name": "Cherry Island Landfill",
+   "city": "Wilmington",
+   "state": "DE",
+   "reported": 932,
+   "lat": 39.732754,
+   "lon": -75.517487,
+   "guess": 550,
+   "low": 160,
+   "high": 1800,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Its numbers at EPA are already high",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 83353
+  },
+  {
+   "id": 1007582,
+   "name": "Oakridge Landfill",
+   "city": "Dorchester",
+   "state": "SC",
+   "reported": 248,
+   "lat": 33.135913,
+   "lon": -80.3963,
+   "guess": 540,
+   "low": 150,
+   "high": 1800,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 996
+  },
+  {
+   "id": 1003406,
+   "name": "Eco-Vista Landfill",
+   "city": "Springdale",
+   "state": "AR",
+   "reported": 548,
+   "lat": 36.138,
+   "lon": -94.2563,
+   "guess": 540,
+   "low": 150,
+   "high": 1800,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 6017
+  },
+  {
+   "id": 1008030,
+   "name": "Otay Landfill",
+   "city": "Chula Vista",
+   "state": "CA",
+   "reported": 638,
+   "lat": 32.6055,
+   "lon": -117.00504,
+   "guess": 540,
+   "low": 150,
+   "high": 1800,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Its numbers at EPA are already high"
+   ],
+   "people": 139065
+  },
+  {
+   "id": 1006186,
+   "name": "Coffee County Landfill",
+   "city": "Elba",
+   "state": "AL",
+   "reported": 833,
+   "lat": 31.511427,
+   "lon": -85.995735,
+   "guess": 520,
+   "low": 150,
+   "high": 1700,
+   "why": [
+    "Rainy place, so trash rots faster",
+    "Its numbers at EPA are already high",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 679
+  },
+  {
+   "id": 1002425,
+   "name": "Rumpke Brown County Landfill",
+   "city": "Georgetown",
+   "state": "OH",
+   "reported": 892,
+   "lat": 38.89689,
+   "lon": -83.903255,
+   "guess": 520,
+   "low": 150,
+   "high": 1700,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Its numbers at EPA are already high"
+   ],
+   "people": 5055
+  },
+  {
+   "id": 1001297,
+   "name": "Arrowhead Landfill",
+   "city": "Uniontown",
+   "state": "AL",
+   "reported": 685,
+   "lat": 32.413,
+   "lon": -87.4685,
+   "guess": 520,
+   "low": 150,
+   "high": 1700,
+   "why": [
+    "Has taken in a lot of trash every year",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 832
+  },
+  {
+   "id": 1002730,
+   "name": "Rhea County Landfill",
+   "city": "Dayton",
+   "state": "TN",
+   "reported": 1133,
+   "lat": 35.56154,
+   "lon": -84.91011,
+   "guess": 520,
+   "low": 150,
+   "high": 1700,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 3002
+  },
+  {
+   "id": 1005839,
+   "name": "Huntsville Landfill",
+   "city": "Huntsville",
+   "state": "AL",
+   "reported": 1100,
+   "lat": 34.68894,
+   "lon": -86.59206,
+   "guess": 510,
+   "low": 140,
+   "high": 1700,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Has taken in a lot of trash every year",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 46821
+  },
+  {
+   "id": 1006260,
+   "name": "Cedar Ridge Landfill",
+   "city": "Lewisburg",
+   "state": "TN",
+   "reported": 105,
+   "lat": 35.461944,
+   "lon": -86.836944,
+   "guess": 510,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Has taken in a lot of trash every year",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 10188
+  },
+  {
+   "id": 1002341,
+   "name": "Laurel Ridge Landfill",
+   "city": "Lily",
+   "state": "KY",
+   "reported": 430,
+   "lat": 37.023652,
+   "lon": -84.082001,
+   "guess": 500,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "EPA’s other way of counting gives it a much higher number",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 8885,
+   "alsoSeen": {
+    "kg": 1300,
+    "give": 280
+   }
+  },
+  {
+   "id": 1005271,
+   "name": "Rumpke/Pendleton County Landfill",
+   "city": "Butler",
+   "state": "KY",
+   "reported": 372,
+   "lat": 38.728889,
+   "lon": -84.41,
+   "guess": 500,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Has taken in a lot of trash every year",
+    "Its trash makes a lot of gas, going by EPA’s formula"
+   ],
+   "people": 1019
+  },
+  {
+   "id": 1006182,
+   "name": "Valley View Landfill",
+   "city": "Sulphur",
+   "state": "KY",
+   "reported": 156,
+   "lat": 38.5035,
+   "lon": -85.2905,
+   "guess": 490,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Holds a lot of trash"
+   ],
+   "people": 2197
+  },
+  {
+   "id": 1001636,
+   "name": "Evergreen Landfill",
+   "city": "Valdosta",
+   "state": "GA",
+   "reported": 420,
+   "lat": 30.81425,
+   "lon": -83.35981,
+   "guess": 490,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Warm place, so trash rots faster",
+    "Holds a lot of trash"
+   ],
+   "people": 4522
+  },
+  {
+   "id": 1007799,
+   "name": "Williamson County Landfill",
+   "city": "Hutto",
+   "state": "TX",
+   "reported": 475,
+   "lat": 30.6036,
+   "lon": -97.5529,
+   "guess": 490,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Has taken in a lot of trash every year",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 7407
+  },
+  {
+   "id": 1007632,
+   "name": "Prairie View Regional Waste Facility",
+   "city": "Lamar",
+   "state": "MO",
+   "reported": 259,
+   "lat": 37.545799,
+   "lon": -94.297661,
+   "guess": 480,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 748
+  },
+  {
+   "id": 1002547,
+   "name": "Three Rivers Regional Landfill",
+   "city": "Pontotoc",
+   "state": "MS",
+   "reported": 852,
+   "lat": 34.2855,
+   "lon": -89.059028,
+   "guess": 480,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 2772
+  },
+  {
+   "id": 1003460,
+   "name": "Grand Central Landfill",
+   "city": "Pen Argyl",
+   "state": "PA",
+   "reported": 228,
+   "lat": 40.853502,
+   "lon": -75.257496,
+   "guess": 480,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 18049
+  },
+  {
+   "id": 1002647,
+   "name": "Itasca Landfill",
+   "city": "Itasca",
+   "state": "TX",
+   "reported": 267,
+   "lat": 32.186802,
+   "lon": -97.109574,
+   "guess": 480,
+   "low": 140,
+   "high": 1600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "EPA’s other way of counting gives it a much higher number"
+   ],
+   "people": 1762
+  },
+  {
+   "id": 1008003,
+   "name": "Countywide Recycling and Disposal Landfill",
+   "city": "East Sparta",
+   "state": "OH",
+   "reported": 182,
+   "lat": 40.666666,
+   "lon": -81.423749,
+   "guess": 480,
+   "low": 130,
+   "high": 1600,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 4865
+  },
+  {
+   "id": 1003937,
+   "name": "Bethlehem Landfill",
+   "city": "Bethlehem",
+   "state": "PA",
+   "reported": 302,
+   "lat": 40.622025,
+   "lon": -75.303509,
+   "guess": 470,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 35475
+  },
+  {
+   "id": 1004476,
+   "name": "Sycamore Ridge Landfill and Victory Landfill",
+   "city": "Pimento",
+   "state": "IN",
+   "reported": 853,
+   "lat": 39.310086,
+   "lon": -87.339916,
+   "guess": 470,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 1206,
+   "alsoSeen": {
+    "kg": 1500,
+    "give": 320
+   }
+  },
+  {
+   "id": 1002813,
+   "name": "Anderson Regional Landfill",
+   "city": "Belton",
+   "state": "SC",
+   "reported": 1112,
+   "lat": 34.57226,
+   "lon": -82.4603,
+   "guess": 470,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "Its numbers at EPA are already high",
+    "Its trash makes a lot of gas, going by EPA’s formula"
+   ],
+   "people": 5108,
+   "alsoSeen": {
+    "kg": 820,
+    "give": 250,
+    "isShared": true
+   }
+  },
+  {
+   "id": 1005895,
+   "name": "Greenwood Farms Landfill",
+   "city": "Tyler",
+   "state": "TX",
+   "reported": 272,
+   "lat": 32.37343,
+   "lon": -95.18784,
+   "guess": 470,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 1930
+  },
+  {
+   "id": 1003240,
+   "name": "Medora Landfill",
+   "city": "Medora",
+   "state": "IN",
+   "reported": 695,
+   "lat": 38.86662,
+   "lon": -86.19976,
+   "guess": 470,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "Has taken in a lot of trash every year",
+    "Its trash makes a lot of gas, going by EPA’s formula"
+   ],
+   "people": 846
+  },
+  {
+   "id": 1003207,
+   "name": "Volunteer Regional Landfill",
+   "city": "Oneida",
+   "state": "TN",
+   "reported": 253,
+   "lat": 36.55119,
+   "lon": -84.485142,
+   "guess": 460,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "EPA’s other way of counting gives it a much higher number",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 2886
+  },
+  {
+   "id": 1007795,
+   "name": "Chestnut Ridge Landfill",
+   "city": "Heiskell",
+   "state": "TN",
+   "reported": 225,
+   "lat": 36.108407,
+   "lon": -84.025101,
+   "guess": 460,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 6803
+  },
+  {
+   "id": 1001639,
+   "name": "Blackfoot Landfill",
+   "city": "Winslow",
+   "state": "IN",
+   "reported": 66,
+   "lat": 38.33,
+   "lon": -87.15,
+   "guess": 460,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "EPA’s other way of counting gives it a much higher number",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 470
+  },
+  {
+   "id": 1003260,
+   "name": "Lockwood Regional Landfill",
+   "city": "Lockwood",
+   "state": "NV",
+   "reported": 645,
+   "lat": 39.494941,
+   "lon": -119.611785,
+   "guess": 450,
+   "low": 130,
+   "high": 1500,
+   "why": [
+    "EPA’s other way of counting gives it a much higher number",
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 1099
+  },
+  {
+   "id": 1003103,
+   "name": "Imperial Landfill",
+   "city": "Imperial",
+   "state": "PA",
+   "reported": 161,
+   "lat": 40.43493,
+   "lon": -80.29011,
+   "guess": 440,
+   "low": 130,
+   "high": 1400,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "EPA’s other way of counting gives it a much higher number",
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 4964
+  },
+  {
+   "id": 1003033,
+   "name": "Ava Landfill",
+   "city": "Ava",
+   "state": "NY",
+   "reported": 391,
+   "lat": 43.461,
+   "lon": -75.412,
+   "guess": 440,
+   "low": 120,
+   "high": 1400,
+   "why": [
+    "Rainy place, so trash rots faster"
+   ],
+   "people": 884
+  },
+  {
+   "id": 1007984,
+   "name": "Upper Piedmont Regional Landfill",
+   "city": "Rougemont",
+   "state": "NC",
+   "reported": 272,
+   "lat": 36.33719,
+   "lon": -78.8299,
+   "guess": 440,
+   "low": 120,
+   "high": 1400,
+   "why": [
+    "EPA’s other way of counting gives it a much higher number"
+   ],
+   "people": 1444
+  },
+  {
+   "id": 1005253,
+   "name": "Juniper Ridge Landfill",
+   "city": "Old Town",
+   "state": "ME",
+   "reported": 315,
+   "lat": 44.9813,
+   "lon": -68.7247,
+   "guess": 440,
+   "low": 120,
+   "high": 1400,
+   "why": [
+    "Has taken in a lot of trash every year"
+   ],
+   "people": 1036
+  },
+  {
+   "id": 1007591,
+   "name": "Newton County Landfill",
+   "city": "Deweyville",
+   "state": "TX",
+   "reported": 536,
+   "lat": 30.342033,
+   "lon": -93.848444,
+   "guess": 430,
+   "low": 120,
+   "high": 1400,
+   "why": [
+    "Rainy place, so trash rots faster",
+    "Warm place, so trash rots faster"
+   ],
+   "people": 32
+  },
+  {
+   "id": 1007851,
+   "name": "Quarry Landfill",
+   "city": "Tulsa",
+   "state": "OK",
+   "reported": 428,
+   "lat": 36.197894,
+   "lon": -95.819885,
+   "guess": 430,
+   "low": 120,
+   "high": 1400,
+   "why": [
+    "Its trash makes a lot of gas, going by EPA’s formula",
+    "Has taken in a lot of trash every year",
+    "Its numbers at EPA are already high"
+   ],
+   "people": 3565
+  },
+  {
+   "id": 1010661,
+   "name": "City of Decatur-Morgan County Regional Landfill",
+   "city": "Trinty",
+   "state": "AL",
+   "reported": 927,
+   "lat": 34.625853,
+   "lon": -87.100856,
+   "guess": 430,
+   "low": 120,
+   "high": 1400,
+   "why": [
+    "Its numbers at EPA are already high"
+   ],
+   "people": 2650
+  }
+ ]
+}

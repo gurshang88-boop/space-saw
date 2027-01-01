@@ -1,0 +1,143 @@
+:root {
+  color-scheme: dark;
+  /* White is what was reported, orange is what was measured, and black is everything else. */
+  --ink: #fff;
+  --dim: #b5b5b5;
+  --faint: #333;
+  --gas: #ff7a1a;
+  --round: 0.4rem;
+  --bar: 3.5rem;
+  --top: 3.6rem;
+  --edge: clamp(1.2rem, 3.4vw, 4rem);
+  --snap: cubic-bezier(0.7, 0, 0.15, 1);
+  --display: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* The app, next to the words */
+  --size: 0.72;
+}
+* { box-sizing: border-box; margin: 0; }
+html, body { height: 100%; }
+body {
+  background: #000; color: var(--ink); overflow: hidden;
+  font: 400 1.06rem/1.45 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased; font-variant-numeric: tabular-nums;
+}
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+a { color: inherit; }
+[hidden] { display: none !important; }
+:focus-visible { outline: 2px solid #fff; outline-offset: 3px; border-radius: 0.3rem; }
+@keyframes wipe { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 -1% 0 0); } }
+@keyframes wipe-out { to { clip-path: inset(0 0 0 101%); } }
+@keyframes grow { from { width: 0; } }
+@keyframes appear { from { opacity: 0; } }
+
+/* The real app, always running. It fills the screen, or moves aside to show its own buttons. */
+#app { position: fixed; inset: 0 0 var(--bar); width: 100vw; height: calc(100vh - var(--bar)); border: 0; background: #0b1722; transform-origin: 100% 50%; transition: transform 700ms var(--snap), border-radius 700ms; }
+body[data-look="window"] #app { transform: translateX(-1.6vw) scale(var(--size)); border-radius: 1.2rem; outline: 2px solid #444; }
+
+/* Strips of words. Each one wipes in, one after another. */
+.words { position: fixed; z-index: 3; inset: 0 0 var(--bar); pointer-events: none; }
+.words a { pointer-events: auto; }
+.block { position: absolute; left: var(--edge); display: grid; justify-items: start; gap: 0.5rem; }
+.block.left { top: 50%; translate: 0 -50%; width: 43vw; }
+.block.left:has(.tall) { width: 58vw; }
+.block.low { bottom: 4.5vh; width: 74vw; }
+.block.foot { bottom: 2.6vh; right: var(--edge); }
+.block.wide { inset: 0 var(--edge); align-content: center; }
+.block.middle { top: 50%; translate: 0 -50%; width: 88vw; }
+.block.side { top: 50%; translate: 0 -50%; left: 1.8vw; width: 25.4vw; }
+.line { font-family: var(--display); animation: wipe 520ms var(--snap) var(--wait, 0ms) both; }
+.line span { padding: 0.06em 0.26em 0.1em; background: #000; color: #fff; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.line.white span { background: #fff; color: #000; }
+.line.gas span { background: var(--gas); color: #000; }
+.line.big { font-weight: 800; font-size: clamp(1.7rem, 3.5vw, 4.2rem); line-height: 1.16; letter-spacing: -0.035em; text-wrap: balance; }
+.line.tall { font-weight: 900; font-size: clamp(2rem, 5.1vw, 6.4rem); line-height: 1.14; letter-spacing: -0.045em; }
+.line.huge { font-weight: 900; font-size: clamp(3.4rem, 9.4vw, 12rem); line-height: 1.06; letter-spacing: -0.06em; white-space: nowrap; }
+.line.huge span { display: inline-block; padding: 0 0.16em 0.05em 0.12em; }
+.line.small { text-wrap: pretty; font-family: inherit; font-weight: 500; font-size: clamp(1rem, 1.42vw, 1.7rem); line-height: 1.5; }
+.line.small span { padding: 0.12em 0.6em 0.16em; }
+.side .line.big { font-size: 2.5vw; }
+.side .line.huge { font-size: 5.6vw; }
+.side .line.small { font-size: max(0.95rem, 1.2vw); }
+.side .line.huge span, .side .line.big span, .side .line.small span, .side .proof { background: none; padding-inline: 0; }
+.proof { display: flex; flex-wrap: wrap; gap: 0.2rem 1.1rem; padding: 0.3rem 0.8rem; background: #000; color: var(--dim); font-size: 0.92rem; animation: appear 400ms 700ms both; }
+.proof a { text-underline-offset: 0.25em; text-decoration-color: #777; }
+.proof a::after { content: " ↗"; }
+.proof a:hover { color: var(--ink); }
+.block.out { animation: wipe-out 240ms var(--snap) both; }
+.block.out * { animation: none; }
+
+/* Full-screen pieces come up over the app, and drop away again */
+.covers { position: fixed; z-index: 2; inset: 0 0 var(--bar); pointer-events: none; }
+.cover { position: absolute; inset: 0; background: #000; animation: rise 620ms var(--snap) both; pointer-events: auto; }
+.cover.out { animation: lift 500ms var(--snap) both; }
+@keyframes rise { from { clip-path: inset(100% 0 0); } to { clip-path: inset(0); } }
+@keyframes lift { from { clip-path: inset(0); } to { clip-path: inset(0 0 100%); } }
+
+/* Giant letters cut out of a white page, with the real 3D world moving behind them */
+.titles { position: fixed; z-index: 4; inset: 0 0 var(--bar); overflow: hidden; pointer-events: none; mix-blend-mode: screen; }
+.titles:empty { display: none; }
+.title { position: absolute; inset: 0; background: #fff; display: grid; align-content: center; padding-left: var(--edge); animation: wipe 560ms var(--snap) both; }
+.title h2 { color: #000; font: 900 min(calc((100vw - 2 * var(--edge)) / var(--letters)), calc((100vh - var(--bar)) * 0.86 / var(--lines)))/0.86 var(--display); font-stretch: 100%; letter-spacing: -0.055em; transform-origin: var(--through) calc(50% / var(--lines)); }
+.title h2 span { display: block; width: max-content; }
+.title.open { animation: none; }
+.title.open h2 { animation: through 860ms cubic-bezier(0.7, 0, 0.6, 1) both; }
+.title.open { background: transparent; transition: background 300ms 480ms; }
+@keyframes through { 0% { scale: 1; } 70% { opacity: 1; } 100% { scale: 34; opacity: 0; } }
+
+/* Which part this is, and the two buttons */
+.bar { position: fixed; z-index: 5; inset: auto 0 0; height: var(--bar); padding: 0 var(--edge); display: flex; align-items: stretch; gap: 1.8rem; background: #000; }
+.bar > b { align-self: center; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap; }
+.bar nav { flex: 1; display: flex; gap: 0.5rem; }
+.bar nav button { position: relative; flex: 1; font-weight: 600; font-size: 0.95rem; color: #8a8a8a; text-align: left; white-space: nowrap; transition: color 150ms; }
+.bar nav button::before, .bar nav i { content: ""; position: absolute; inset: 0 0 auto; height: 3px; background: var(--faint); }
+.bar nav i { background: #fff; transform-origin: left; scale: 0 1; transition: scale 500ms; }
+.bar nav button:hover, .bar nav button[data-now] { color: var(--ink); }
+.controls { display: flex; align-items: center; gap: 0.5rem; }
+.controls button { padding: 0.45rem 0.95rem; border-radius: var(--round); font-weight: 700; background: #262626; white-space: nowrap; transition: background 150ms, color 150ms; }
+.controls .strong, .controls button:hover { background: #fff; color: #000; }
+
+/* Live: the demo steps back and the app belongs to whoever is there */
+.live { position: fixed; z-index: 6; inset: 0 0 auto; height: var(--top); padding: 0 var(--edge); display: flex; align-items: center; gap: 1.8rem; background: #fff; color: #000; }
+.live b { font-size: 1.15rem; font-weight: 800; letter-spacing: -0.01em; }
+.live ol { list-style: none; padding: 0; margin-right: auto; display: flex; gap: 1.6rem; font-weight: 500; }
+.live li { display: flex; align-items: center; gap: 0.5rem; white-space: nowrap; }
+.live li::before { content: ""; width: 1.05rem; height: 1.05rem; border: 2px solid #000; border-radius: 0.2rem; }
+.live li.done::before { content: "✓"; display: grid; place-items: center; background: #000; color: #fff; font: 800 0.8rem/1 sans-serif; }
+.live button { padding: 0.5rem 1rem; border-radius: var(--round); background: #000; color: #fff; font-weight: 700; white-space: nowrap; }
+body[data-live] :is(.bar, .words, .covers) { display: none; }
+body[data-live] #app { inset: var(--top) 0 0; height: calc(100vh - var(--top)); transition: none; }
+
+/* The pointer that uses the app */
+#hand { position: fixed; z-index: 7; left: 0; top: 0; width: 1.9rem; height: 2.28rem; pointer-events: none; opacity: 0; translate: 60vw 70vh; transition: translate 620ms cubic-bezier(0.45, 0, 0.15, 1), opacity 200ms, scale 120ms; transform-origin: 10% 10%; }
+#hand path { fill: #fff; stroke: #000; stroke-width: 1.6; stroke-linejoin: round; }
+#hand.on { opacity: 1; }
+#hand.down { scale: 0.8; }
+#problem { position: fixed; z-index: 8; left: 50%; top: 1.2rem; translate: -50% 0; padding: 0.6rem 1.1rem; border-radius: var(--round); background: #fff; color: #000; font-weight: 600; }
+#problem:empty { display: none; }
+
+@media (max-width: 1400px) { .bar { gap: 1.2rem; } .bar nav button { font-size: 0.85rem; } }
+@media (max-width: 1250px) { .bar > b { display: none; } }
+/* Phones: the words sit at the bottom, over the picture */
+@media (max-width: 900px) {
+  :root { --bar: 3.9rem; --edge: 1rem; --size: 1; }
+  .block:is(.left, .low, .middle) { top: auto; bottom: 1rem; translate: none; width: auto; right: 1rem; }
+  .line.big { font-size: 1.65rem; }
+  .line.tall { font-size: 1.85rem; }
+  .line.huge { font-size: min(5rem, 15.6vw); }
+  .line.small { font-size: 0.98rem; line-height: 1.45; }
+  .proof { font-size: 0.82rem; }
+  body[data-look="window"] #app { transform: none; border-radius: 0; inset: 13.5rem 0 var(--bar); height: calc(100vh - 13.5rem - var(--bar)); }
+  .block.side { top: 0.8rem; translate: none; left: 1rem; width: auto; right: 1rem; gap: 0.2rem; }
+  .side .line.big { font-size: 1.45rem; }
+  .side .line.huge { font-size: 2.9rem; }
+  .side .line.small { font-size: 0.92rem; line-height: 1.35; }
+  .bar { flex-wrap: wrap; gap: 0; padding: 0 1rem; align-content: start; }
+  .bar nav { flex: 1 0 100%; height: 0.8rem; gap: 0.3rem; }
+  .bar nav span { display: none; }
+  .controls { flex: 1; }
+  .controls button { flex: 1; }
+  .live { gap: 0.9rem; }
+  .live ol { display: none; }
+  .live b { margin-right: auto; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

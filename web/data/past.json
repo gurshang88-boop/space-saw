@@ -1,0 +1,1865 @@
+{
+ "followed": 1007054,
+ "months": [
+  {
+   "day": "2024-07-01",
+   "judged": 21,
+   "top": [
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.3,
+     "days": 6
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 4
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 3.9,
+     "days": 7
+    },
+    {
+     "id": 1006179,
+     "name": "Newby Island Landfill",
+     "state": "CA",
+     "times": 3.3,
+     "days": 9
+    },
+    {
+     "id": 1007800,
+     "name": "Atascocita Landfill",
+     "state": "TX",
+     "times": 2.7,
+     "days": 4
+    },
+    {
+     "id": 1006899,
+     "name": "McCarty Road Landfill",
+     "state": "TX",
+     "times": 2.5,
+     "days": 5
+    },
+    {
+     "id": 1011371,
+     "name": "Yolo County Central Landfill",
+     "state": "CA",
+     "times": 2.1,
+     "days": 9
+    }
+   ]
+  },
+  {
+   "day": "2024-08-01",
+   "judged": 23,
+   "top": [
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.3,
+     "days": 6
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 4
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 3.7,
+     "days": 9
+    },
+    {
+     "id": 1006179,
+     "name": "Newby Island Landfill",
+     "state": "CA",
+     "times": 3.3,
+     "days": 9
+    },
+    {
+     "id": 1007800,
+     "name": "Atascocita Landfill",
+     "state": "TX",
+     "times": 2.6,
+     "days": 5
+    },
+    {
+     "id": 1006899,
+     "name": "McCarty Road Landfill",
+     "state": "TX",
+     "times": 2.5,
+     "days": 5
+    },
+    {
+     "id": 1011371,
+     "name": "Yolo County Central Landfill",
+     "state": "CA",
+     "times": 2.1,
+     "days": 9
+    }
+   ]
+  },
+  {
+   "day": "2024-09-01",
+   "judged": 28,
+   "top": [
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.3,
+     "days": 6
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 5.3,
+     "days": 8
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 5
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 3.7,
+     "days": 9
+    },
+    {
+     "id": 1006179,
+     "name": "Newby Island Landfill",
+     "state": "CA",
+     "times": 3.7,
+     "days": 14
+    },
+    {
+     "id": 1011371,
+     "name": "Yolo County Central Landfill",
+     "state": "CA",
+     "times": 3.3,
+     "days": 10
+    },
+    {
+     "id": 1004743,
+     "name": "Toland Road Landfill",
+     "state": "CA",
+     "times": 2.7,
+     "days": 6
+    },
+    {
+     "id": 1007800,
+     "name": "Atascocita Landfill",
+     "state": "TX",
+     "times": 2.6,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2024-10-01",
+   "judged": 29,
+   "top": [
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.3,
+     "days": 6
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 5.3,
+     "days": 8
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 4
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 5
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 3.7,
+     "days": 9
+    },
+    {
+     "id": 1006179,
+     "name": "Newby Island Landfill",
+     "state": "CA",
+     "times": 3.7,
+     "days": 14
+    },
+    {
+     "id": 1011371,
+     "name": "Yolo County Central Landfill",
+     "state": "CA",
+     "times": 3.3,
+     "days": 10
+    },
+    {
+     "id": 1004743,
+     "name": "Toland Road Landfill",
+     "state": "CA",
+     "times": 2.7,
+     "days": 6
+    }
+   ]
+  },
+  {
+   "day": "2024-11-01",
+   "judged": 29,
+   "top": [
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 7.1,
+     "days": 6
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 9
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4,
+     "days": 5
+    },
+    {
+     "id": 1004743,
+     "name": "Toland Road Landfill",
+     "state": "CA",
+     "times": 2.7,
+     "days": 6
+    },
+    {
+     "id": 1007800,
+     "name": "Atascocita Landfill",
+     "state": "TX",
+     "times": 2.6,
+     "days": 5
+    },
+    {
+     "id": 1006179,
+     "name": "Newby Island Landfill",
+     "state": "CA",
+     "times": 2.6,
+     "days": 14
+    }
+   ]
+  },
+  {
+   "day": "2024-12-01",
+   "judged": 32,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 18,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 7.1,
+     "days": 6
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 9
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 6
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4,
+     "days": 5
+    },
+    {
+     "id": 1004743,
+     "name": "Toland Road Landfill",
+     "state": "CA",
+     "times": 2.7,
+     "days": 6
+    }
+   ]
+  },
+  {
+   "day": "2025-01-01",
+   "judged": 32,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 18,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 7.1,
+     "days": 6
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 10
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 6
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4,
+     "days": 5
+    },
+    {
+     "id": 1004743,
+     "name": "Toland Road Landfill",
+     "state": "CA",
+     "times": 2.7,
+     "days": 6
+    }
+   ]
+  },
+  {
+   "day": "2025-02-01",
+   "judged": 39,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 18,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 6
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2025-03-01",
+   "judged": 39,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 18,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 6
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    },
+    {
+     "id": 1005042,
+     "name": "Recology Hay Road Landfill",
+     "state": "CA",
+     "times": 4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2025-04-01",
+   "judged": 40,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 18,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1007615,
+     "name": "Fairless Landfill",
+     "state": "PA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 6
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    }
+   ]
+  },
+  {
+   "day": "2025-05-01",
+   "judged": 42,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 18,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 5.4,
+     "days": 4
+    },
+    {
+     "id": 1007615,
+     "name": "Fairless Landfill",
+     "state": "PA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 6
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.3,
+     "days": 9
+    }
+   ]
+  },
+  {
+   "day": "2025-06-01",
+   "judged": 44,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 14.4,
+     "days": 6
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1007615,
+     "name": "Fairless Landfill",
+     "state": "PA",
+     "times": 4.4,
+     "days": 5
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 7
+    }
+   ]
+  },
+  {
+   "day": "2025-07-01",
+   "judged": 46,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 13.6,
+     "days": 7
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 7
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4.1,
+     "days": 10
+    }
+   ]
+  },
+  {
+   "day": "2025-08-01",
+   "judged": 48,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 13.6,
+     "days": 7
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 6.1,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 7
+    },
+    {
+     "id": 1004515,
+     "name": "Wasco County Landfill",
+     "state": "OR",
+     "times": 4,
+     "days": 11
+    }
+   ]
+  },
+  {
+   "day": "2025-09-01",
+   "judged": 49,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 13.9,
+     "days": 8
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 8
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    },
+    {
+     "id": 1004548,
+     "name": "Visalia Landfill",
+     "state": "CA",
+     "times": 4.3,
+     "days": 7
+    }
+   ]
+  },
+  {
+   "day": "2025-10-01",
+   "judged": 53,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.7,
+     "days": 9
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 12.4,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    }
+   ]
+  },
+  {
+   "day": "2025-11-01",
+   "judged": 58,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.1,
+     "days": 11
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.8,
+     "days": 4
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    }
+   ]
+  },
+  {
+   "day": "2025-12-01",
+   "judged": 61,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.1,
+     "days": 11
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.8,
+     "days": 4
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.8,
+     "days": 7
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    }
+   ]
+  },
+  {
+   "day": "2026-01-01",
+   "judged": 64,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.1,
+     "days": 11
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.8,
+     "days": 5
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    }
+   ]
+  },
+  {
+   "day": "2026-02-01",
+   "judged": 68,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.1,
+     "days": 11
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    },
+    {
+     "id": 1002478,
+     "name": "Pine Ridge Landfill",
+     "state": "GA",
+     "times": 4.4,
+     "days": 4
+    }
+   ]
+  },
+  {
+   "day": "2026-03-01",
+   "judged": 73,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.1,
+     "days": 11
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 9,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.5,
+     "days": 12
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2026-04-01",
+   "judged": 75,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.1,
+     "days": 11
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 9,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.5,
+     "days": 10
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.6,
+     "days": 13
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2026-05-01",
+   "judged": 79,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.2,
+     "days": 12
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 9,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.3,
+     "days": 11
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.4,
+     "days": 14
+    }
+   ]
+  },
+  {
+   "day": "2026-06-01",
+   "judged": 81,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12,
+     "days": 13
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 7.9,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.3,
+     "days": 11
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.5,
+     "days": 15
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2026-07-01",
+   "judged": 84,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.6,
+     "days": 15
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 7.9,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.3,
+     "days": 11
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.5,
+     "days": 15
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2026-08-01",
+   "judged": 86,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 11.9,
+     "days": 17
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 6.7,
+     "days": 6
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.3,
+     "days": 11
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.6,
+     "days": 16
+    },
+    {
+     "id": 1006501,
+     "name": "Western Regional Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 5
+    }
+   ]
+  },
+  {
+   "day": "2026-09-01",
+   "judged": 86,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 11.9,
+     "days": 17
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 6.7,
+     "days": 6
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.3,
+     "days": 11
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.6,
+     "days": 16
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.4,
+     "days": 13
+    }
+   ]
+  },
+  {
+   "day": "2026-10-01",
+   "judged": 86,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 11.8,
+     "days": 18
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 6.7,
+     "days": 6
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.3,
+     "days": 11
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.6,
+     "days": 17
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 6
+    },
+    {
+     "id": 1004010,
+     "name": "Forward Landfill",
+     "state": "CA",
+     "times": 4.2,
+     "days": 14
+    }
+   ]
+  },
+  {
+   "day": "2026-11-01",
+   "judged": 88,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 11.8,
+     "days": 18
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1003456,
+     "name": "Arden Landfill",
+     "state": "PA",
+     "times": 8.2,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 6.7,
+     "days": 6
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.2,
+     "days": 12
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.6,
+     "days": 17
+    },
+    {
+     "id": 1003281,
+     "name": "Seabreeze Environmental Landfill",
+     "state": "TX",
+     "times": 4.6,
+     "days": 7
+    }
+   ]
+  },
+  {
+   "day": "2026-12-01",
+   "judged": 97,
+   "top": [
+    {
+     "id": 1007054,
+     "name": "Coffin Butte Landfill",
+     "state": "OR",
+     "times": 12.2,
+     "days": 19
+    },
+    {
+     "id": 1007897,
+     "name": "Trail Ridge Landfill",
+     "state": "FL",
+     "times": 10.5,
+     "days": 5
+    },
+    {
+     "id": 1003456,
+     "name": "Arden Landfill",
+     "state": "PA",
+     "times": 8.2,
+     "days": 4
+    },
+    {
+     "id": 1004487,
+     "name": "Richland Creek Road Landfill",
+     "state": "GA",
+     "times": 7.5,
+     "days": 5
+    },
+    {
+     "id": 1007706,
+     "name": "Richland County Landfill",
+     "state": "SC",
+     "times": 6.7,
+     "days": 6
+    },
+    {
+     "id": 1007815,
+     "name": "Butterfield Station Landfill",
+     "state": "AZ",
+     "times": 5.2,
+     "days": 12
+    },
+    {
+     "id": 1006090,
+     "name": "Hickory Hill Landfill",
+     "state": "SC",
+     "times": 5,
+     "days": 8
+    },
+    {
+     "id": 1004682,
+     "name": "South Dade Landfill",
+     "state": "FL",
+     "times": 4.6,
+     "days": 17
+    }
+   ]
+  }
+ ]
+}
