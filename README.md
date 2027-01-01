@@ -1,111 +1,71 @@
 # They Said, Space Saw
 
-Rotting trash makes methane. You cannot see it or smell it. It heats the planet about 80 times as much as carbon dioxide, and it helps make smog, which sets off asthma.
+They Said, Space Saw is, a comparison between what landfills _say_ they leak and what was _actually_ seen from above. The user types in a US city, flies down to the nearest measured landfill on a 3D map, and sees how much methane it reported next to how much planes and satellites measured. From there, they can see who is downwind and create a letter asking for inspection.
 
-Landfills report how much of it they leak. Planes and satellites measure it too. This shows both.
+<img width="1918" height="912" alt="image" src="https://github.com/user-attachments/assets/09b6c201-c5ff-4584-ab76-2c63d33b4f13" />
 
-Type your city, fly down to the closest measured landfill in 3D, hold a button, and the real gas pours out while the number climbs from what was reported to what was measured.
 
-![Coffin Butte Landfill in Oregon. Reported 151, measured 1,945 kilograms of methane an hour.](docs/picture.jpg)
+## The problem
 
-## What we found
+Rotting trash makes methane, a gas you can't see or smell. It heats the planet about 80 times as much as carbon dioxide over 20 years [[1]](). It also helps form smog, which can trigger asthma attacks, especially in kids [[2]](). The UN estimates that every million tonnes of methane is tied to about 4,000 asthma-related emergency visits a year worldwide [[3]]().
 
-The EPA has landfills with gas wells work out their leak two ways and pick one to report. Both picks are allowed. We compared them with what was measured.
+Landfills are one of the biggest sources of it in the US, but they mostly calculate their leaks instead of measuring them. When planes surveyed about 250 landfills, they found major leaks at 52% of them [[4]](), and average emissions were 1.4 times higher than reported [[5]]().
 
-| | Reported | Measured | |
-|---|---|---|---|
-| 169 landfills picked the lower answer | 469 | 896 | **1.9 times** |
-| 99 landfills picked the higher answer | 870 | 826 | 0.9 times |
+## Who it helps
 
-Averages in kilograms of methane an hour. A second satellite, which had no part in finding this, sees the same split at 536 more landfills. Run it yourself with `node scripts/two-answers.mjs`. What it does not prove is in [docs/learning.md](docs/learning.md#which-answer-a-landfill-picks-says-a-lot).
+About 18.6 million people, including 4.2 million kids, live within 3 miles of a landfill that reports to the EPA (counted using 2020 Census data). This project is for them, the community groups that speak up for them, and the inspectors who need to know where to start.
 
-## Run it
+For instance, say a parent near Corvallis, Oregon searches their city:
+1. The app shows that Coffin Butte Landfill reported 151 kg of methane an hour, but the measured average was 1,945 kg, almost 13 times more.
+2. They see which homes and schools are downwind, and the best spot to check first for the leak.
+3. They create a letter with the real numbers, addressed to the right state office.
+4. An inspector now has a specific spot to look at, instead of a general complaint about a smell.
+5. If the leak is found and fixed, less gas escapes, which means less smog and fewer bad smells nearby.
 
-You need [Node](https://nodejs.org) 20 or newer. There is nothing to install. The tests and the data scripts need Node 22.
+The last steps have happened before. After a NASA plane found large leaks at a Los Angeles landfill in 2016, repairs were made and odour complaints dropped by 55 to 60% [[6]](), although odour problems came back in later years.
 
-```bash
-npm start        # then open http://localhost:4320
-```
+<img width="1918" height="915" alt="image" src="https://github.com/user-attachments/assets/c6157cb6-aa66-4a3e-8b31-176fae17587b" />
 
-Press "Watch the demo" for a tour that uses the real app by itself. Press "Try it live" any time to take over.
+## How it works
 
-| Keys | What they do |
-|---|---|
-| Space, arrow keys | next or last part of the demo |
-| `L` | live, and back to the demo |
-| `1` to `4` | See it, Who it reaches, Why it matters, Fix it |
-| `T` | top view or 3D view |
-| Escape | back to the Earth |
+1. Each gas reading goes to the nearest landfill within 2 km.
+2. The readings are averaged by day. If a plane or satellite looked and saw no gas, that counts as 0.
+3. The average is compared to the landfill's latest report or its 5 year average, whichever is higher
+4. It only counts as a "big gap" if gas was seen on at least 4 days, the average is at least 5 times the report, and even the low estimate is at least 2 times the report. Only 9 of the 307 landfills compared passed all of that.
 
-## What you can do
+These rules were made to be as fair as possible to the landfills. Using the higher reported number means one unusually low year can't make a landfill look worse than it is, and only averaging the days with gas would make the leak look bigger.
 
-- **See it.** Hold to see the gas, then play every day it was measured. The dashed line is the higher answer the landfill worked out and did not report.
-- **Cut it open.** The ground slices open and shows trash rotting, gas rising, and pipes catching some of it. The pipe numbers are what the landfill told the EPA. The inside is our drawing.
-- **Find the leak.** Every day it was measured, stacked up. A pin drops on the spot to check first. Using only older days, the next day's gas started inside our circle 62% of the time. For the EPA's own spot on the map, it was 11%.
-- **Find open trash.** AI looks over an aerial photo and outlines trash nobody has covered yet. On 47 landfills it had never seen, its best guess was right on 32.
-- **Who it reaches.** Which homes and schools are downwind, hour by hour, for the next two days.
-- **A year of wind.** All of 2025 in ten seconds, with the number of school days the wind blew to each school.
-- **Gas at a school.** About how much of the gas gets there, next to normal air. It is an estimate, and the screen says so.
-- **Ride the wind.** Follow one puff of air to a real school, at the speed in the forecast.
-- **Why it matters.** What methane does, with this landfill's own numbers, and who lives within 3 miles.
-- **Fix it.** What fixing the leak is worth, and what inspectors already found.
-- **Fix it now or later.** Drag the year. The ball is all the gas that gets out while everyone waits, to scale.
-- **Write a letter.** A polite letter with the real numbers, the spot to check first, and the state office that takes it.
-- **Flyer for neighbors.** One page in English or Spanish, with who to call. It is inside "Write a letter".
-- **Print a report.** One page for an inspector, with every measured day and every source.
-- **Your own landfill.** If the closest one has no public measurement, the app says so and shows what we predict.
-- **Where to measure next.** A computer learned from 284 measured landfills and guesses which others leak the most. Tested on states it never saw. How it works and every failed try is in [docs/learning.md](docs/learning.md).
-- **A second satellite.** Europe's Sentinel-5P is blurry, so we added up 8 years of it and followed the wind. Where it is sure, the app says so. On 1,940 spots with no landfill, it was fooled 4 times.
-- **Past test.** The biggest gaps as they would have looked each month, using only data that was public by then.
+For landfills that have never been measured, a model predicts which ones leak the most. It uses ridge regression, which is basically a weighted sum where no single input gets too much say. Random forest and LightGBM were tried too, but they did worse, likely because there were only a couple hundred measured landfills to learn from. All of the results, including what failed, are in docs/learning.md.
 
-Small links next to the big numbers open the place each number came from.
+It is plain JavaScript with Node.js and MapLibre, with no packages to install. `scripts/` downloads the data, `finder/` has the comparison logic and the model, `data/` stores the results, `server/` runs the site, `web/` is everything the user sees, and `test/` contains 625 tests.
 
-## Where the data comes from
+## What makes it different
 
-| What | From |
-|---|---|
-| Gas measured by planes and satellites | [Carbon Mapper](https://carbonmapper.org), free for noncommercial use, credit required |
-| A second look at the gas | Europe's [Sentinel-5P](https://registry.opendata.aws/sentinel5p/), with wind from [NASA POWER](https://power.larc.nasa.gov) |
-| Gas reported, landfill size, wells, inspections | [US EPA](https://www.epa.gov/ghgreporting) |
-| 2024 reports, which EPA has not published | [Environmental Integrity Project](https://environmentalintegrity.org/2024-greenhouse-gas-reporting-program-data/) |
-| People and kids | [2020 US Census](https://www.census.gov) |
-| Adults with asthma | [CDC PLACES](https://www.cdc.gov/places/) |
-| Schools and buildings | [OpenStreetMap](https://www.openstreetmap.org/copyright), through [OpenFreeMap](https://openfreemap.org) |
-| Wind | [Open-Meteo](https://open-meteo.com) |
-| Shape of the ground | [USGS 3DEP](https://www.usgs.gov/3d-elevation-program), measured by lasers on planes, and AWS Terrain Tiles |
-| Photos | USGS, USDA, NASA. Contains modified Copernicus Sentinel data |
+Carbon Mapper publishes the measurements that project uses, and the Environmental Defense Fund has [a map](https://landfills.edf.org/) that compares satellite readings to EPA reports, so this isn't the first project to compare the two. What it adds is the next step: where to inspect first (based on the extra gas and how many people live nearby), who is downwind hour by hour, and a letter, flyer, or report that's ready to send.
 
-Facts used in the demo, with the exact words from each source, are in [docs/facts.md](docs/facts.md).
+It also turned up something interesting. Landfills with gas wells calculate their leak in two ways and can report either one. The 169 that picked the lower answer leaked about 1.9 times what they reported on average, while the 99 that picked the higher answer were pretty close (0.9 times).
 
-## What counts as a big gap
+## Try it
 
-1. Every methane reading since January 2023 goes to the nearest reporting landfill within 2 km, by either of the two spots EPA has for it.
-2. Readings are added up per pass and averaged per day. A pass that saw nothing counts as zero.
-3. That average is compared with the landfill's latest report or its five-year average, whichever is higher.
-4. It needs 4 or more measured days, at least 5 times the report, and at least 2 times on the low end.
+Install [Node](https://nodejs.org/en) (20 or newer), then type `npm start` in the terminal and open [http://localhost:4320](http://localhost:4320). Press "Watch the demo" for a tour, or search "Corvallis" to see the example used above. An internet connection is needed for the map photos and wind. To run the tests, use `npm test` (needs Node 22).
 
-The past test uses this gap. **Where to inspect first** on the first screen also counts people: the low end of what was measured, minus the report, times everyone within 3 miles.
+**Working now:** city and ZIP code search, 284 measured landfills, every day of readings, the best spot to check first, a two day downwind forecast, predictions, and the letter, flyer (English and Spanish), and inspector report.
 
-All the rules are in `finder/constants.mjs`. They were set before the final ranking was run. One fix came later: EPA has two spots on the map for most landfills, and the first one hid 44 measured landfills. Either spot counts now.
+**Planned:** feedback from residents and inspectors, Canadian landfills, and the flyer in more languages (like French for Canada).
 
-## What it cannot say
+## Limitations
+- A big gap is a reason to inspect a landfill, not proof that it broke a rule.
+- The health research nears landfills is mixed. A study of 242,409 people in Italy linked landfill gas to slightly more hospital stays for breathing problems [[7]](), but a survey near a Missouri landfill did not find significantly more asthma [[8]](). Smog from methane also spreads worldwide instead of staying near one landfill.
+- Measurements come from certain days while reports cover a full year, and the newest reports published by the EPA are from 2023. The gas reaching a school is an estimate, and the inside view of a landfill is a drawing.
+- A letter can't force a repair. California now requires landfills to investigate leaks seen from above [[9]](), but most places don't have a rule like that.
 
-Readings are snapshots on certain days. Reports cover a year, and the ones EPA has published stop at 2023. The 2024 ones are shown next to them in "About the data". A big gap is a reason to inspect, not proof that anyone broke a rule.
-How much gas gets to a school is an estimate. The AI that looks for open trash learned from photos another AI marked, and it can be wrong.
-Good maps already exist from Carbon Mapper, EDF, RMI and Full Circle Future. This one adds what to do next: where to inspect first, who is downwind, and the letter.
+## Credits
 
-## For developers
+- **Gas:** [Carbon Mapper](https://carbonmapper.org/) and [Sentinel-5P](https://registry.opendata.aws/sentinel5p/)
+- **Reports:** [US EPA](https://www.epa.gov/ghgreporting) and the [Environmental Integrity Project](https://environmentalintegrity.org/2024-greenhouse-gas-reporting-program-data/)
+- **People and health:** [US Census](https://www.census.gov/) and [CDC Places](https://www.cdc.gov/places/)
+- **Wind:** [Open-Meteo](https://open-meteo.com/) and [NASA POWER](https://power.larc.nasa.gov/)
+- **Map:** [MapLibre](https://maplibre.org/), [OpenStreetMap](https://www.openstreetmap.org/copyright) through [OpenFreeMap](https://openfreemap.org/), [USGS 3DEP](https://www.usgs.gov/3d-elevation-program), and [AWS Terrain Tiles](https://registry.opendata.aws/terrain-tiles/)
+- **Photos:** [USGS](https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer) (main map), [USDA NAIP](https://naip-usdaonline.hub.arcgis.com/) through [Microsoft Planetary Computer](https://planetarycomputer.microsoft.com/dataset/naip) (close-ups), backups when map doesn't load: [Sentinel-2](https://registry.opendata.aws/sentinel-2-l2a-cogs/) and [Blue Marble](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/base-topography-bathymetry) by NASA Earth Observatory. Contains modified Copernicus Sentinel data 2024 and 2025
 
-```bash
-npm test         # all tests, no internet needed
-npm run keep     # run once at home: saves maps, gas and wind, so it can be shown with no wifi
-node scripts/predict.mjs   # learn again and redo the guesses
-npm run data     # download everything again and redo the ranking
-npm run trash    # look at every aerial photo again, and teach the AI again
-npm run year     # download last year's wind again, slowly
-
-npm run pack     # before putting it online: takes the map pieces of the main landfills along
-npm run warm     # after putting it online: asks for those pieces once, so the first visitor gets them right away
-```
-
-Plain JavaScript, no dependencies to install. `finder/` has the rules, `scripts/` gets the data, `server/` serves it, `web/` is the page.
+More sources are in docs/facts.md.
