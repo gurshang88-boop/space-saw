@@ -3,7 +3,7 @@ import { load } from './files.mjs'
 import { mapLimit } from './http.mjs'
 
 /** Run this right after putting the site up. It asks for the main landfills' map pieces once, so the first real visitor gets them right away. */
-const SITE = process.argv[2] ?? 'https://space-saw.vercel.app'
+const SITE = process.argv[2] ?? 'https://space-saw-gurshan.vercel.app'
 const FIRST_FEW = 5
 const AT_ONCE = 12
 const LONGEST_MS = 20_000
